@@ -7,7 +7,8 @@
 * can be tamed with any fruit, and fed more to shoot a vibration signal in the general direction of the nearest ore within 8 blocks
 * Like to naturally hunt insects, so you can use them to clean out silverfish, cave spiders, etc 
 
-![image](https://user-images.githubusercontent.com/81661263/207985150-f34510ad-dbe0-4e20-9b3b-2db4222c233b.png)
+![image](https://user-images.githubusercontent.com/81661263/207990092-3e872422-2234-4f2e-9bf4-8ad84d81b919.png)
+
 ## Guano
 * Occasionally, you may find patches of guano on the ground underneath bat colonies.
 * Can be harvested and used for a variety of things, including a gunpowder recipe and fertilizer/bonemeal

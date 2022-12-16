@@ -19,4 +19,5 @@
 * Spawn in darkness semi rarely, replacing the bat spawning system.
 * Dust bunnies popping up in untended areas makes more sense than bats too
 * Perhaps dust bunnies can appear in chests as items? Click on them before they disappear to spawn them in the world :o
-![image](https://user-images.githubusercontent.com/81661263/208006770-052760d0-e444-47c9-8a1f-3e21eb74350b.png)
+
+![image](https://user-images.githubusercontent.com/81661263/208007549-9c57c389-2989-41d1-a273-ca6f917488d8.png)

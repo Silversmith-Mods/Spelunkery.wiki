@@ -14,3 +14,9 @@
 * Can be harvested and used for a variety of things, including a gunpowder recipe and fertilizer/bonemeal
 
 # Dust Bunnies
+* cute little buns made of dust, very skittish and sprints away when you approach
+* Chase and punch them to get a clump of dust, which can be “opened"(?) for randomized mining loot, as if they've picked it up on their travels.
+* Spawn in darkness semi rarely, replacing the bat spawning system.
+* Dust bunnies popping up in untended areas makes more sense than bats too
+* Perhaps dust bunnies can appear in chests as items? Click on them before they disappear to spawn them in the world :o
+![image](https://user-images.githubusercontent.com/81661263/208006770-052760d0-e444-47c9-8a1f-3e21eb74350b.png)

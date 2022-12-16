@@ -12,5 +12,14 @@
 * Cinnabar produces calcite and lots of redstone dust.
 
 # Pink Salt
- -worldgen
- -uses
+* Underground mineral that is exclusive to its large veins, instead of generating at a specific y level, incentivizing you to make salt mines :o
+* Perhaps mineshafts could also have a high chance to intersect salt veins
+* natural salt blocks also tend to form speleothem-like drips in caves
+* Rock salt blocks & clusters make good antifreeze; they prevent ice from forming in a 8 block radius around them. Slimes also hate salt & take damage from it.
+***
+* craft rock salt into various building blocks including polished salt, polished salt bricks, and rock salt tiles(made from raw rock salt)
+* They have the unique quality of letting light through without being able to be seen through, making way for interesting lighting methods. * Illuminated salt blocks also gain a glowing texture to further the glow effect
+* Craft rock salt into salt lamps, pretty orange and pink lanterns which can be hung from the ceiling or placed on the ground.
+* Salt lamps can be encased in glass to create a special decorative stand-in for beacon lighting
+
+![image](https://user-images.githubusercontent.com/81661263/208008653-141becc4-c8d9-4736-b940-e59d9edb88ad.png)

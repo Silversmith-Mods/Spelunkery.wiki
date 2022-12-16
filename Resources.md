@@ -15,11 +15,31 @@
 * Underground mineral that is exclusive to its large veins, instead of generating at a specific y level, incentivizing you to make salt mines :o
 * Perhaps mineshafts could also have a high chance to intersect salt veins
 * natural salt blocks also tend to form speleothem-like drips in caves
-* Rock salt blocks & clusters make good antifreeze; they prevent ice from forming in a 8 block radius around them. Slimes also hate salt & take damage from it.
-***
-* craft rock salt into various building blocks including polished salt, polished salt bricks, and rock salt tiles(made from raw rock salt)
+* salt rock blocks & clusters make good antifreeze; they prevent ice from forming in a 8 block radius around them. Slimes also hate salt & take damage from it.
+
+[image of generation]
+
+## Rock Salt Blocks
+* craft salt rocks into various building blocks including polished salt, polished salt bricks, and rock salt tiles(made from raw rock salt)
 * They have the unique quality of letting light through without being able to be seen through, making way for interesting lighting methods. * Illuminated salt blocks also gain a glowing texture to further the glow effect
 * Craft rock salt into salt lamps, pretty orange and pink lanterns which can be hung from the ceiling or placed on the ground.
 * Salt lamps can be encased in glass to create a special decorative stand-in for beacon lighting
 
+## Salt Circles
+* Crush salt rocks into powdered salt, which can be placed like redstone to form salt circles. Undead mobs cannot cross salt lines, so it makes a good repellent & capture mechanism.
+* Salt circles could perhaps be generated in witch huts? Perhaps a new basement part :0
+* PERFECT for spooky witchy builds, combined with candles and stuff hhhhh
+* Placed salt also hurts slimes
+
 ![image](https://user-images.githubusercontent.com/81661263/208008653-141becc4-c8d9-4736-b940-e59d9edb88ad.png)
+
+# Nephrite
+* solidified experience that takes on the form of a dark green gemstone
+* found in geode-like formations disguised by stone formations that stick out
+* a sensorless & shriekerless sculk patch will also generate inside the geode, to imply a food chain connection between the two, and to foreshadow the deep dark
+* usually found near water
+
+## Nephrite Blocks
+* nephrite blocks are able to store experience inside, and spread their xp among connected blocks allowing for massive nephrite experience batteries
+* nephrite jumpers are able to push experience through nephrite blocks, allowing for mass transport of exp.
+* craft nephrite into an experience charm, which is a handheld battery that can hold up to the equivalent of 30 levels.

@@ -12,12 +12,12 @@
 * Cinnabar produces calcite and lots of redstone dust.
 
 # Pink Salt
-* Underground mineral that is exclusive to its large veins, instead of generating at a specific y level, incentivizing you to make salt mines :o
+* Underground mineral that is exclusive to its dense veins, instead of generating at a specific y level, incentivizing you to make salt mines :o
 * Perhaps mineshafts could also have a high chance to intersect salt veins
 * natural salt blocks also tend to form speleothem-like drips in caves
-* salt rock blocks & clusters make good antifreeze; they prevent ice from forming in a 8 block radius around them. Slimes also hate salt & take damage from it.
+* salt rock blocks & chunks make good antifreeze; they prevent ice from forming in a 8 block radius around them. Slimes also hate salt & take damage from it.
 
-[image of generation]
+![image](https://user-images.githubusercontent.com/81661263/208217324-d49abe86-0f66-4a7f-9a64-d79e15384697.png)
 
 ## Rock Salt Blocks
 * craft salt rocks into various building blocks including polished salt, polished salt bricks, and rock salt tiles(made from raw rock salt)
@@ -34,12 +34,12 @@
 ![image](https://user-images.githubusercontent.com/81661263/208008653-141becc4-c8d9-4736-b940-e59d9edb88ad.png)
 
 # Nephrite
-* solidified experience that takes on the form of a dark green gemstone
-* found in geode-like formations disguised by stone formations that stick out
-* a sensorless & shriekerless sculk patch will also generate inside the geode, to imply a food chain connection between the two, and to foreshadow the deep dark
-* usually found near water
+* Solidified experience that takes on the form of a dark green gemstone
+* Found in geode-like formations disguised by stone formations that stick out
+* Curiously, a small sculk patch also spawns inside the geode. Perhaps there is a connection between nephrite and sculk?
+* Usually found near water
 
 ## Nephrite Blocks
-* nephrite blocks are able to store experience inside, and spread their xp among connected blocks allowing for massive nephrite experience batteries
+* Carved nephrite is able to store experience inside and equalize its xp fill level among connected carved nephrite, allowing for large xp storage setups.
 * nephrite jumpers are able to push experience through nephrite blocks, allowing for mass transport of exp.
 * craft nephrite into an experience charm, which is a handheld battery that can hold up to the equivalent of 30 levels.

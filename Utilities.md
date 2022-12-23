@@ -10,4 +10,4 @@ Glow sticks also come in all 16 colors + the glow ink hue, allowing for countles
 
 # Demolitions Table
 
-# Haste potion
+# Recall & Haste Potions

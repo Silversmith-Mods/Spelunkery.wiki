@@ -41,7 +41,7 @@
 
 ### Milly Bubcap
 * miniscule mushroom that can stack like candles
-* tinyyyyy
+* tiny & can be put in a flower pot
 
 # Sporophytes & Bryophytes
 * replace grass & tall grass generation in moss patches

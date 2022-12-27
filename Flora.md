@@ -16,15 +16,24 @@
 * Often you can find lone phosphor mushrooms in other biomes rarely.
 * Large phosphors are very rare, intended to be used as landmarks
 
+### Glow Mold
+* slimey sprout of glow lichen which has formed a rough mushroom shape
+* decently uncommon
+* found on the wall and ground
+* attracts slimes
+
+### Mushgloom
+* gloomy purplish mushroom found in the deepslate layer which gives off an eerie green glow from its spots
+* poisonous to eat! no nomnoms
+* found on the wall and ground
+
+### Dwarf Stool
+* mushroom found near dirt in all layers
+
 ### Shaggy Sculkcap
 * found in the deep dark, ground only
 * It slowly spreads sculk veins around it, and drips an unappetizing dark substance.
 * Large variants are sometimes found in the deep dark
-
-### Slime Mold
-* icky gross layer of slimelike fungus which grows in the dripstone caves
-* attracts slimes, which now spawn in the dripstone caves instead of slime chunks.
-* when broken drops slimeballs
 
 ### Red & Brown Mushrooms
 * nice new textures

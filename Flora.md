@@ -42,6 +42,7 @@
 * rare miniscule mushroom that can stack like candles
 * tiny & can be put in a flower pot
 * can be found across the normal stone layer, albeit quite rarely
+![image](https://user-images.githubusercontent.com/81661263/209714230-bdd1156a-1e35-445b-89db-a6bc68bf8419.png)
 
 # Sporophytes & Bryophytes
 * replace grass & tall grass generation in moss patches
@@ -55,5 +56,3 @@
 # Glow Worms
 * Glowing spots that generate on cave ceilings in watery biomes
 * Emissive texture but doesnt produce light, creating a beautiful starry night sky effect
-
-![image](https://user-images.githubusercontent.com/81661263/209714230-bdd1156a-1e35-445b-89db-a6bc68bf8419.png)

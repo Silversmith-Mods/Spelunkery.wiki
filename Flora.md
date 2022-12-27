@@ -39,6 +39,10 @@
 * nice new textures
 * can be placed on the wall now
 
+### Milly Bubcap
+* miniscule mushroom that can stack like candles
+* tinyyyyy
+
 # Sporophytes & Bryophytes
 * replace grass & tall grass generation in moss patches
 * lusher, greener

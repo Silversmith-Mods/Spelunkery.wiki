@@ -1,47 +1,23 @@
 # Underground Mushrooms
-### Ink Mushrooms
-* found in all caves, on the ground. 
-* In the deepslate layers white ink mushrooms can also be mixed in; these are purely cosmetic.
+### Conk Fungus:
+* Generation: On logs on the surface and walls in near-surface caves (dirt layer)
+* Use: Source of wood while in caves
 
-### Shelf Fungus
-* found in all caves, mainly on the walls and logs in mineshafts
-* Often generate above ground as well, on logs & dirt uncommonly
-* Has two random texture variants, model is like coral fans
+### Inkcap
+* Generation: General cave mushroom, white ones mixed in in deepslate layer
+* Use: Dyes, decoration
 
-### Phosphor Fungus
-* Glowing mushroom that shines through the darkness with an emissive texture
-* Found in dripstone caves & the deep dark uncommonly
-* found on the wall and ground
-* Often you can find lone phosphor mushrooms in other biomes rarely.
+### Phosphor
+* Generation: Grows on Wall & ground in dripstone caves and near aquifers
+* Use: Interchangeable with glow ink for glowsticks
 
-### Glow Mold
-* formerly glow glungus
-* slimey sprout of glow lichen which has formed a rough mushroom shape
-* decently uncommon
-* found on the wall and ground in dripstone caves and in any biome in the deepslate layer
-* attracts slimes
+### Portabella 
+* Generation: Dirt patches, surface caves, Dank Caves (we'll talk about this later)
+* Use: Can be roasted and eaten, big Spelunker's Delight potential
 
-### Mushgloom
-* gloomy purplish mushroom found in the general deepslate layer in large patches which gives off an eerie green glow from its spots
-* found on the wall and ground
-
-### Dwarf Stool
-* formerly portabella mushroom
-* mushroom found on dirt in all cave layers
-
-### Shaggy Sculkcap
-* found in the deep dark, ground only mushroom
-* It slowly spreads sculk veins around it, and drips an unappetizing dark substance.
-
-### Red & Brown Mushrooms
-* nice new textures
-* can be placed on the wall now
-
-### Milly Bubcap
-* rare miniscule mushroom that can stack like candles
-* tiny & can be put in a flower pot
-* can be found across the normal stone layer, albeit quite rarely
-![image](https://user-images.githubusercontent.com/81661263/209714230-bdd1156a-1e35-445b-89db-a6bc68bf8419.png)
+### Milly Bubcap:
+* Generation: Quite rare, any underground biome. Can stack up to 8 bubs in a single block similar to candles.
+* Use: baby c:
 
 # Sporophytes & Bryophytes
 * replace grass & tall grass generation in moss patches
@@ -51,7 +27,3 @@
 * hanging roots found in all caves except the deep dark & lush caves
 * occasionally drops sticks instead of itself
 * can be climbed
-
-# Glow Worms
-* Glowing spots that generate on cave ceilings in watery biomes
-* Emissive texture but doesnt produce light, creating a beautiful starry night sky effect

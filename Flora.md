@@ -23,7 +23,6 @@
 
 ### Mushgloom
 * gloomy purplish mushroom found in the general deepslate layer in large patches which gives off an eerie green glow from its spots
-* poisonous to eat! no nomnoms
 * found on the wall and ground
 
 ### Dwarf Stool

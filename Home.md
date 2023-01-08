@@ -1,1 +1,1 @@
-Welcome to the underground_overhaul wiki!
+Welcome to the wiki for the Spelunkery Mod!

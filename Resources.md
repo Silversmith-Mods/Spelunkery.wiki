@@ -63,4 +63,4 @@
 * A Redstone clock is required to make the best use of a Diode as it only transfers 1 Charge when it receives a signal.
 
 ## Nephrite Charm
-*The Nephrite Charm can store up to 30 levels of experience and transfer them back to you at will.
+* The Nephrite Charm can store up to 30 levels of experience and transfer them back to you at will.

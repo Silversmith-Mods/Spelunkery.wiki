@@ -1,13 +1,14 @@
 ### Conk Fungus:
-* On logs on the surface, walls in near-surface caves and in Abandoned Mineshafts.
-* Source of wood while in caves, Interchangeable with Wood Planks in most recipes.
+* On logs on the surface, walls in near-surface caves and in Abandoned Mineshafts
+* Source of wood while in caves, Interchangeable with Wood Planks in most recipes
 
 ![conk fungi](https://user-images.githubusercontent.com/62686557/211235524-974fc070-77e9-4082-9568-0311783fcfb7.png)
 
-### Inkcap
-* On cave floors everywhere, Pale Inkcaps generate below y=0. 
-* Often found in patches with Red and Brown mushrooms in caves, huge variants included.
-* Used to craft black and white dye respectively, can be bonemealed to become giant.
+### Inkcap Mushrooms
+* On cave floors everywhere, Pale Inkcaps generate below y=0
+* Often found in patches with Red and Brown mushrooms in caves, huge variants included
+* Used to craft black and white dye respectively, can be bonemealed to become giant
+* Can spread slowly over time like red and brown mushrooms
 
 ![2023-01-08_21 22 06](https://user-images.githubusercontent.com/62686557/211237730-c9d7b230-e298-4ca4-9c4f-2cf2d4099585.png)
 
@@ -19,16 +20,17 @@
 ![2023-01-08_21 23 52](https://user-images.githubusercontent.com/62686557/211237727-df200a35-aabf-49d2-9c5b-78c49d96e89f.png)
 
 
-### Portabella 
-* Dirt and Mycelium patches just below the surface, Huge Portabellas appear in Dark Forests. 
-* Starts as a Button Mushroom, grows into Crimini and then finally the Portabella.
-* All growth stages can be eaten for various effects. Portabellas can be cooked.
+### Portabellas, Criminis and Button Mushrooms
+* Dirt and Mycelium patches just below the surface, Huge Portabellas appear in Dark Forests
+* Starts as a Button Mushroom, grows into Crimini and then finally the Portabella
+* All growth stages can be eaten for various effects. Portabellas can be cooked
+* Can spread slowly over time like red and brown mushrooms but the new ones that appear are always Button Mushrooms
 
 ![2023-01-08_21 36 27](https://user-images.githubusercontent.com/62686557/211237716-4e61a2a7-b367-492e-801c-b29b837a2541.png)
 
 
 ### Milly Bubcap:
-* Quite rare but can appear anywhere underground. Can stack up to 8 bubs in a single block similar to candles.
+* Quite rare but can appear anywhere underground. Can stack up to 8 bubs in a single block similar to Candles or Sea Pickles
 
 ![2023-01-08_21 40 10](https://user-images.githubusercontent.com/62686557/211237684-254665bd-502b-4ad9-9cac-6a8024cac602.png)
 
@@ -40,7 +42,7 @@
 
 
 ### Tangle Roots:
-* Climbable roots that appear under dirt overhangs on or near the surface.
-* Used to create rope ladders.
+* Climbable roots that appear under dirt overhangs on or near the surface
+* Used to create rope ladders
 
 ![2023-01-08_21 38 53](https://user-images.githubusercontent.com/62686557/211237706-7ee37c54-78bb-40f7-8636-e4b55c2009a6.png)

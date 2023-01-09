@@ -9,7 +9,7 @@
 * Lazurite: 0-2 Gold Nuggets
 * Cinnabar: 1-3 Redstone Dust
 
-https://user-images.githubusercontent.com/62686557/211240723-dc0494e1-1756-4b50-8d79-8eb22b9f28d4.mp4
+![grindstone](https://user-images.githubusercontent.com/62686557/211240877-c3394069-6124-467d-a42f-f67849d34b9f.png)
 
 
 # Ore Veins

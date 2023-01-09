@@ -3,7 +3,7 @@
 * Dig up Rough Diamonds and Emeralds. Lapis Lazuli ore will drop Rough Lazurite and Redstone Ores drop Rough Cinnabar.
 * Use them on a grindstone to polish them into their refined states.
 
-![image](https://user-images.githubusercontent.com/81661263/207983129-b43ef139-2134-4e26-8498-8ce6e624919c.png)
+![rough gem blocks](https://user-images.githubusercontent.com/62686557/211238177-468318cb-60b9-4eca-a559-ad0e2031d9cd.png)
 
 * Some gems create additional byproducts when ground. 
 * Lazurite: 0-2 Gold Nuggets
@@ -15,19 +15,24 @@
 ### Large Lapis Veins 
 * Large Lapis Veins can be found in deserts and consist of a cluster of several roughly 3x3x10 tall veins in close proximity.
 * The veins consist of Sandstone Lapis Ore, Gold Ore, and Rough Lazurite Blocks.
+![lapis vein](https://user-images.githubusercontent.com/62686557/211238161-23e64322-2dfd-4e16-bfa8-838626f6ff03.png)
 
 ### Large Emerald Veins 
 * Large Emerald Veins can be found in Mountains and consist of random clusters of Andesite Emerald Ore and Rough Emerald Blocks.
+![emerald_vein](https://user-images.githubusercontent.com/62686557/211238381-525ca695-6bb6-495d-8930-8579dd6d450e.png)
 
 ### Large Cinnabar Veins 
 * Large Cinnabar Veins can be found at the very bottom of the world in any overworld biome and spread out like the wires of a machine.
 * These veins consist of Calcite Redstone Ore and Rough Cinnabar Blocks.
+![cinnabar vein](https://user-images.githubusercontent.com/62686557/211238399-3da24fb8-2bf2-4615-91a9-67f4524b776f.png)
 
 ### Large Coal Veins 
 * Large Coal Veins can be found in Swamps and consist of flat, strata-like sheets of coal ore, coal blocks and Smooth Basalt Diamond Ore.
+![coal vein](https://user-images.githubusercontent.com/62686557/211238154-75e84371-f011-4d90-a8dc-ed6b85e39499.png)
 
 ### Large Gold Veins 
 * Large Gold Veins can be found throughout the nether in random clusters consisting of Nether Gold Ore and Raw Gold Blocks
+![gold vein](https://user-images.githubusercontent.com/62686557/211238702-af6f17c6-103d-40bd-b5f7-12ce000ca47a.png)
 
 # Rock Salt
 * Underground mineral that generates in stripes and rarely clusters at high elevations in mountainous biomes.

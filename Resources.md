@@ -9,8 +9,11 @@
 * Lazurite: 0-2 Gold Nuggets
 * Cinnabar: 1-3 Redstone Dust
 
-## Ore Veins
-* These four ores can also be found in large veins in various places throughout the world. 
+https://user-images.githubusercontent.com/62686557/211240723-dc0494e1-1756-4b50-8d79-8eb22b9f28d4.mp4
+
+
+# Ore Veins
+* These ores and others can also be found in large veins in various places throughout the world. 
 
 ### Large Lapis Veins 
 * Large Lapis Veins can be found in deserts and consist of a cluster of several roughly 3x3x10 tall veins in close proximity.

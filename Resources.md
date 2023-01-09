@@ -46,10 +46,12 @@
 * Craft salt rocks into various building blocks including Polished, Brick, and all the slab and stair variants.
 * Rock Salt can also be used to make a Salt Lamp, a light toggleable by right-click that can be placed on the ground or hung from the ceiling.
 
+![image](https://user-images.githubusercontent.com/81661263/208008653-141becc4-c8d9-4736-b940-e59d9edb88ad.png)
+
 ### Salt Circles
 * Using a Rock Salt crystal on a Grindstone will create Salt Powder, which can be placed like redstone, at which point it becomes impassable to Undead creatures, enabling you to create Salt Circles.
 
-![image](https://user-images.githubusercontent.com/81661263/208008653-141becc4-c8d9-4736-b940-e59d9edb88ad.png)
+![salt](https://user-images.githubusercontent.com/62686557/211241396-0272fd97-c935-4a4a-81ab-6f0449c1ce8f.png)
 
 # Nephrite
 * A dark green stone found in large boulders deep underground often encased by Tuff and surrounding something more sinister in its core.

@@ -1,6 +1,7 @@
 # Rope Ladders
 * Rope Ladders, crafted from Tangle Roots are a useful tool for ascending and descending large gaps
 * Rope ladders have the ability to be placed like scaffolding (extending downwards when right clicking them with another) and the ability to be automatically retracted one-by-one by right-clicking the top ladder
+* When they are extended downward, it is possible for them to be supported by only the ladder above it, meaning that it doesn't need a block behind it like vanilla ladders
 
 ![2023-01-15_01 16 11](https://user-images.githubusercontent.com/62686557/212528279-ad46da9d-40c5-4c66-b5fe-dbb8a52708fe.png)
 

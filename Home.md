@@ -7,6 +7,8 @@ Spelunkery has three main goals:
 - To revamp tool progression to enhance the experience of mining.
 - To populate the underground with new landmarks and points of interest to strengthen the variety of caves.
 - To provide novel and useful tools to improve otherwise mundane tasks related to exploration.
+
+Check out the sidebar menu to learn more about all the features we have to offer!
  
 
 This mod is fully playable and quite enjoyable as-is but development is ongoing as we strive to meet the above goals with bigger and better features.

@@ -8,6 +8,7 @@
 * Wooden Rails can be placed similar to scaffolding in the sense that depending on the direction you face, their placement will continue down the rail line.
 * Wooden Rails can also extend over air gaps without support, making them ideal for crossing ravines.
 
+![rails](https://user-images.githubusercontent.com/62686557/212528587-4fd1e374-9b19-422b-8941-116dbe58fc6e.png)
 
 
 # Glow Sticks
@@ -29,6 +30,7 @@
 # Bottle o' Portal Fluid
 * The Bottle o' Portal Fluid, obtained by right-clicking a block of Crying Obsidian with a glass bottle, will teleport you to your spawnpoint when drunk, so long as you are in the same dimension as your spawnpoint.
 
+![2023-01-15_01 40 12](https://user-images.githubusercontent.com/62686557/212528799-ffeb926f-b321-459d-8647-94a82c1eb1ff.png)
 
 
 # Recovery Compass Tweaks

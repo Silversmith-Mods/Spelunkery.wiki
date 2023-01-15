@@ -49,6 +49,17 @@
 
 ![2023-01-15_00 29 03](https://user-images.githubusercontent.com/62686557/212526422-06cb3e9f-a6a6-4eeb-a869-fd1bcf741e0b.png)
 
+* In oceans, the stripes become Smooth Basalt
+* Below y=0 they are a combination of Basalt and Smooth Basalt
+
+![2023-01-15_01 17 45](https://user-images.githubusercontent.com/62686557/212528220-9154f9b2-673f-41af-8889-cd83f9c7316a.png)
+![2023-01-15_01 18 30](https://user-images.githubusercontent.com/62686557/212528221-cbc7d3c1-5a74-4557-87d0-35e08d3c6dd9.png)
+
+* In Lush Caves, there are stripes of Calcite encased with Clay
+* Below y=0 they become Clay encased by Tuff
+
+![2023-01-15_01 22 02](https://user-images.githubusercontent.com/62686557/212528265-73cc7722-3f5d-477f-9626-291dae26e0f1.png)
+
 
 # Ore Veins
 * These ores and others can also be found in large veins in various places throughout the world

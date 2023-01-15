@@ -1,20 +1,37 @@
 # Rope Ladders
 * Rope Ladders, crafted from Tangle Roots are a useful tool for ascending and descending large gaps. Rope ladders have the ability to be placed like scaffolding (extending downwards when right clicking them with another) and the ability to be automatically retracted one-by-one by right-clicking the top ladder
 
+![2023-01-15_01 16 11](https://user-images.githubusercontent.com/62686557/212528279-ad46da9d-40c5-4c66-b5fe-dbb8a52708fe.png)
+
+
 # Wooden Rails
 * Wooden Rails can be placed similar to scaffolding in the sense that depending on the direction you face, their placement will continue down the rail line.
 * Wooden Rails can also extend over air gaps without support, making them ideal for crossing ravines.
+
+
 
 # Glow Sticks
 * Glow Sticks are a light source that can be placed on any surface or thrown like a snowball (placing itself wherever it lands).
 * They can be thrown and placed underwater, making them idea for subnautical exploration.
 * Glow sticks also come in all 16 colors + the glow ink hue, making them ideal for marking out pathways to different locations.
+* They also support colored lighting via integration with the Shimmer mod.
+
+![glowstix_1](https://user-images.githubusercontent.com/62686557/212528378-d7c41fdb-3771-434c-b8d0-9a0cb617e7c6.png)
+![glowstix_2](https://user-images.githubusercontent.com/62686557/212528380-443654af-8485-46e8-b46c-8942965a6644.png)
+
 
 # Depth Meter
 * The Depth Meter, crafted with copper and redstone, tells you your current elevation without making you rely on the f3 menu. 
 
+![2023-01-15_01 28 46](https://user-images.githubusercontent.com/62686557/212528502-c0ce800b-864f-4a67-8942-d9cb6d18b78c.png)
+
+
 # Bottle o' Portal Fluid
 * The Bottle o' Portal Fluid, obtained by right-clicking a block of Crying Obsidian with a glass bottle, will teleport you to your spawnpoint when drunk, so long as you are in the same dimension as your spawnpoint.
 
+
+
 # Recovery Compass Tweaks
 * The vanilla Recovery Compass crafted with echo shards and a compass that points to your most recent death point will no longer drop from your inventory when you die, it stays with you, more easily allowing it to have its intended functionality. 
+
+![compass](https://user-images.githubusercontent.com/62686557/212528491-df778e79-1fc7-4b4b-9482-084eba087896.png)

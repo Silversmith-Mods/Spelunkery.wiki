@@ -40,6 +40,15 @@
 
 ![2023-01-14_23 50 00](https://user-images.githubusercontent.com/62686557/212525540-1b83a4bc-e3d7-46b2-baa5-8e4860b0124b.png)
 
+# Stone Variants Worldgen
+* The random patchy blobs of Granite, Andesite, Diorite, Dirt and Gravel have been disabled
+* In their place, large stripes of these blocks generate instead
+* For a given region, there will randomly be one of the three stone types, occasionally a region will have no secondary stone at all
+* Below y=0, tuff will generate in place of the other three stone types
+* Up to 20 blocks below the surface, Dirt, Coarse Dirt and Gravel will generate instead
+
+![2023-01-15_00 29 03](https://user-images.githubusercontent.com/62686557/212526422-06cb3e9f-a6a6-4eeb-a869-fd1bcf741e0b.png)
+
 
 # Ore Veins
 * These ores and others can also be found in large veins in various places throughout the world

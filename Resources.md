@@ -2,12 +2,12 @@
 
 ## Raw Nuggets
 * Iron and Gold Ingots can be crafted into nuggets so likewise, now too can their raw forms
-* When playing with the Create Mod installed, Raw Copper Nuggets are enabled as well as Raw Zinc Nuggets
+* The Deepslate version of each of the metal ores will drop a few extra raw nuggets when mined, incentivizing mining deep underground
+* Nether Gold Ore now drops Raw Gold Nuggets
 
 ![2023-01-14_23 59 41](https://user-images.githubusercontent.com/62686557/212525573-fa903a4b-0758-409e-81c7-f35db427ee03.png)
 
-* The Deepslate version of each of the metal ores will drop a few extra raw nuggets when mined, incentivizing mining deep underground
-* Nether Gold Ore now drops Raw Gold Nuggets
+* When playing with the Create Mod installed, Raw Copper Nuggets are enabled as well as Raw Zinc Nuggets to fill out the sets
 
 ![2023-01-15_00 02 10](https://user-images.githubusercontent.com/62686557/212525586-bf78e0b6-e37e-4e60-be9e-034ba9942b10.png)
 

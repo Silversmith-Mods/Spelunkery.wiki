@@ -6,10 +6,15 @@
 ![rough gem blocks](https://user-images.githubusercontent.com/62686557/211238177-468318cb-60b9-4eca-a559-ad0e2031d9cd.png)
 
 * Some gems create additional byproducts when ground. 
+* Shift-right clicking a stack of rough materials on a grindstone will polish the entire stack and create the appropriate amount of byproduct
 * Lazurite: 0-2 Gold Nuggets
 * Cinnabar: 1-3 Redstone Dust
 
 ![grindstone](https://user-images.githubusercontent.com/62686557/211240877-c3394069-6124-467d-a42f-f67849d34b9f.png)
+
+* Diamonds and Emeralds can only be ground on a Diamond Grindstone, crafted with Rough Diamond Shards and Deepslate
+
+
 
 
 # Ore Veins

@@ -176,3 +176,4 @@
 * Its magnetism can be interfered with if there is a strong magnetic field nearby which can be caused by Magnetite blocks
 * If there is a Magnetite block within 128 blocks, the compass will point toward it instead of north
 
+![2023-02-01_17 40 11](https://user-images.githubusercontent.com/62686557/216193068-04327755-9f45-4730-a9bf-33961cb89cbb.png)

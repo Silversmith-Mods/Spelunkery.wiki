@@ -152,7 +152,7 @@
 
 ### Magnetite Block
 * Magnetite generates in small clusters underground, surrounded by Lava and Deepslate iron, encased in a shell of Obsidian
-* Can only be obtained by using Silk Touch or a Hammer and Chisel
+* Drops Magnetite Chunks and can only be obtained by using Silk Touch or a Hammer and Chisel
 * Can be crafted into a Lodestone by combining with Chiseled Stone Bricks and Cinnabar
 
 ![2023-02-01_17 35 37](https://user-images.githubusercontent.com/62686557/216192006-71df3fd1-8de3-4b0a-a305-edfac9d84620.png)

@@ -29,6 +29,27 @@
 ![2023-01-15_01 28 46](https://user-images.githubusercontent.com/62686557/212528502-c0ce800b-864f-4a67-8942-d9cb6d18b78c.png)
 
 
+# Magnetic Compass
+* Always points north and displays the player's current X and Z coordinates when right-clicked
+* Its magnetism can be interfered with if there is a strong magnetic field nearby which can be caused by Magnetite blocks
+* If there is a Magnetite block within 128 blocks, the compass will point toward it instead of north
+
+![2023-02-01_17 40 11](https://user-images.githubusercontent.com/62686557/216193068-04327755-9f45-4730-a9bf-33961cb89cbb.png)
+
+
+# Item Magnet
+* Crafted from Magnetite Chunks and Cinnabar
+* When activated by right click, draws nearby items toward the player
+
+![2023-02-01_17 39 13](https://user-images.githubusercontent.com/62686557/216192499-04c0bdef-99fe-4644-a137-e49d88de4060.png)
+
+
+## Nephrite Charm
+* The Nephrite Charm can store up to 30 levels of experience and transfer them back to you at will
+
+![2023-01-15_01 13 16](https://user-images.githubusercontent.com/62686557/212527991-dde22343-08e8-4422-b43d-df0e114dc025.png)
+
+
 # Bottle o' Portal Fluid
 * The Bottle o' Portal Fluid, obtained by right-clicking a block of Crying Obsidian with a glass bottle, will teleport you to your spawnpoint when drunk, so long as you are in the same dimension as your spawnpoint
 * If Supplementaries is installed, you can use a Bottle o' Portal Fluid or Crying Obsidian on a Jar to fill it with up to 12 bottles worth of Portal Fluid

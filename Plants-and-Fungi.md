@@ -13,11 +13,12 @@
 ![2023-01-08_21 22 06](https://user-images.githubusercontent.com/62686557/211237730-c9d7b230-e298-4ca4-9c4f-2cf2d4099585.png)
 
 
-### Phosphor Fungi
+### Phosphor Fungi and Mushglooms
 * Grows on Wall & ground in caves below y=0
 * Used to craft glowsticks, alternative to glow ink sacs
 
 ![2023-01-08_21 23 52](https://user-images.githubusercontent.com/62686557/211237727-df200a35-aabf-49d2-9c5b-78c49d96e89f.png)
+![2023-02-01_18 05 25](https://user-images.githubusercontent.com/62686557/216196977-4e9f4b81-13e5-456d-9f1b-cd6341314a2c.png)
 
 
 ### Portabellas, Criminis and Button Mushrooms

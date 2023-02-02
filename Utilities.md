@@ -45,16 +45,15 @@
 ![2023-02-01_17 39 13](https://user-images.githubusercontent.com/62686557/216192499-04c0bdef-99fe-4644-a137-e49d88de4060.png)
 
 
-## Nephrite Charm
+# Nephrite Charm
 * The Nephrite Charm can store up to 30 levels of experience and transfer them back to you at will
 
 ![2023-01-15_01 13 16](https://user-images.githubusercontent.com/62686557/212527991-dde22343-08e8-4422-b43d-df0e114dc025.png)
 
 
-# Bottle o' Portal Fluid
-* The Bottle o' Portal Fluid, obtained by right-clicking a block of Crying Obsidian with a glass bottle, will teleport you to your spawnpoint when drunk, so long as you are in the same dimension as your spawnpoint
-* If Supplementaries is installed, you can use a Bottle o' Portal Fluid or Crying Obsidian on a Jar to fill it with up to 12 bottles worth of Portal Fluid
-* Right-clicking on the Jar o' Portal Fluid will have the same effect as drinking from the bottle
+# Bottle o' Dimensional Tears
+* The Bottle o' Dimensional Tears, obtained by right-clicking a block of Crying Obsidian or a Charged Respawn Anchor with a glass bottle
+* It will teleport you to your spawnpoint when drunk
 
 ![2023-01-15_01 40 12](https://user-images.githubusercontent.com/62686557/212528799-ffeb926f-b321-459d-8647-94a82c1eb1ff.png)
 
@@ -64,3 +63,10 @@
 * Instead, it stays in your your inventory, allowing you to immediately track down your death point
 
 ![compass](https://user-images.githubusercontent.com/62686557/212528491-df778e79-1fc7-4b4b-9482-084eba087896.png)
+
+# Hammer and Chisel
+* Hammer and Chisels can be crafted from Flint or Obsidian, determining their durability and mining level.
+* They instantly break any block within their mining level that's mining tool is a pickaxe and drop the block as if mined with silk touch
+* Shift right clicking a brick block will convert it to its chiseled form if it has one
+
+![2023-02-01_17 57 18](https://user-images.githubusercontent.com/62686557/216196608-07108484-6941-4cb0-8c7f-8e2512afb632.png)

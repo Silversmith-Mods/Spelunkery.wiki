@@ -11,13 +11,24 @@
 
 ![2023-01-15_00 02 10](https://user-images.githubusercontent.com/62686557/212525586-bf78e0b6-e37e-4e60-be9e-034ba9942b10.png)
 
+### Lump of Coal
+* Coal can be crafted into eight Lumps of Coal 
+* Lumps of Coal smelt one item each
+* They also drop from Deepslate Coal Ore
+
+![2023-02-03_12 03 52](https://user-images.githubusercontent.com/62686557/216675548-3321a10e-2d63-424b-9c28-8e46546bcfb8.png)
+
 
 ## Gem Shards
-* Cinnabar, Lapis Lazuli, Emeralds and Diamonds each can be crafted into 9 of their respective Shards, making Shards function like Nuggets
+* Cinnabar, Lapis Lazuli, Emeralds and Diamonds each can be crafted into nine of their respective Shards, making Shards function like Nuggets
 * Gem Shards also have Rough versions like the gems and gem blocks do which can be polished and crafted into rough gems
 * Much like the metal ores, the Deepslate variants of the gem ores will occasionally drop extra Rough Shards when mined
 
 ![2023-01-15_00 15 46](https://user-images.githubusercontent.com/62686557/212525942-5eac6fcd-33f2-4d3a-83ce-2c4483287971.png)
+
+* When playing with Sully's Mod installed, Rough and Polished Jade Shards are enabled.
+
+![2023-02-03_12 06 01](https://user-images.githubusercontent.com/62686557/216675531-186eb9bc-f983-47f2-8eea-3464a50ab041.png)
 
 
 # Rough Gemstones
@@ -39,6 +50,7 @@
 * The Diamond Grindstone retains all functionality of the normal grindstone, including polishing other rough gems
 
 ![2023-01-14_23 50 00](https://user-images.githubusercontent.com/62686557/212525540-1b83a4bc-e3d7-46b2-baa5-8e4860b0124b.png)
+
 
 # Stone Variants Worldgen
 * The random patchy blobs of Granite, Andesite, Diorite, Dirt and Gravel have been disabled

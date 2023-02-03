@@ -1,6 +1,6 @@
 # Shards and Raw Nuggets
 
-## Raw Nuggets
+### Raw Nuggets
 * Iron and Gold Ingots can be crafted into nuggets so likewise, now too can their raw forms
 * The Deepslate version of each of the metal ores will drop a few extra raw nuggets when mined, incentivizing mining deep underground
 * Nether Gold Ore now drops Raw Gold Nuggets
@@ -19,7 +19,7 @@
 ![2023-02-03_12 03 52](https://user-images.githubusercontent.com/62686557/216675548-3321a10e-2d63-424b-9c28-8e46546bcfb8.png)
 
 
-## Gem Shards
+### Gem Shards
 * Cinnabar, Lapis Lazuli, Emeralds and Diamonds each can be crafted into nine of their respective Shards, making Shards function like Nuggets
 * Gem Shards also have Rough versions like the gems and gem blocks do which can be polished and crafted into rough gems
 * Much like the metal ores, the Deepslate variants of the gem ores will occasionally drop extra Rough Shards when mined

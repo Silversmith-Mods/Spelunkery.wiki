@@ -97,16 +97,36 @@
 
 ![image](https://user-images.githubusercontent.com/81661263/208217324-d49abe86-0f66-4a7f-9a64-d79e15384697.png)
 
+* Rock Salt can also be created by throwing Salt into a bucket of water placed above a Fire or Campfire
+
+![2023-02-01_18 11 33](https://user-images.githubusercontent.com/62686557/216673074-f8c75934-b67e-40d6-8f32-05080dd9bddb.png)
+
+
 ### Rock Salt Blocks
 * Craft salt rocks into various building blocks including Polished, Brick, and all the slab and stair variants
 * Rock Salt can also be used to make a Salt Lamp, a light toggleable by right-click that can be placed on the ground or hung from the ceiling
 
 ![image](https://user-images.githubusercontent.com/81661263/208008653-141becc4-c8d9-4736-b940-e59d9edb88ad.png)
 
-### Salt Circles
-* Using a Rock Salt crystal on a Grindstone will create Salt Powder, which can be placed like redstone, at which point it becomes impassable to Undead creatures, enabling you to create Salt Circles
+### Salt
+* Using a Rock Salt crystal on a Grindstone will create Salt in the form of a powder, which can be placed like redstone.
+* Salt is impassable to Undead creatures, enabling you to trap them by encircling them with salt
 
 ![salt](https://user-images.githubusercontent.com/62686557/211241396-0272fd97-c935-4a4a-81ab-6f0449c1ce8f.png)
+
+
+### Bucket of Salt
+* Smelting a Bucket of Water in a Furnace or combining a Bucket with eight Salt will produce a Bucket of Salt
+* Buckets of Salt can be used to place down eight piles of salt
+
+![2023-02-01_18 08 37](https://user-images.githubusercontent.com/62686557/216672628-21725c58-de59-4d13-8842-15bd56571a45.png)
+
+
+### Salt Block
+* Nine salt can be crafted together to make a block that acts like sand
+
+![2023-02-01_18 09 28](https://user-images.githubusercontent.com/62686557/216672592-e57c447d-468b-4a03-af83-20fa6c1d62e7.png)
+
 
 # Nephrite
 * A dark green stone found in small boulders deep underground, encased by Tuff and surrounding something more sinister in its core

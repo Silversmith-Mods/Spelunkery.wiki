@@ -107,7 +107,7 @@
 # Pink Salt
 * Underground mineral that generates in stripes and clusters at high elevations in mountainous biomes
 
-![image](https://user-images.githubusercontent.com/81661263/208217324-d49abe86-0f66-4a7f-9a64-d79e15384697.png)
+![2023-01-31_10 14 32](https://user-images.githubusercontent.com/62686557/216679580-6232c448-6d9a-4287-afb8-c9bdbf3e9117.png)
 
 * Rock Salt can also be created by throwing Salt into a bucket of water placed above a Fire or Campfire
 

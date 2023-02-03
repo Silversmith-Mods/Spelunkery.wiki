@@ -104,8 +104,8 @@
 ![2023-01-15_00 36 24](https://user-images.githubusercontent.com/62686557/212526630-ec053b2b-af56-4597-8de7-91af58477b61.png)
 
 
-# Rock Salt
-* Underground mineral that generates in stripes and rarely clusters at high elevations in mountainous biomes
+# Pink Salt
+* Underground mineral that generates in stripes and clusters at high elevations in mountainous biomes
 
 ![image](https://user-images.githubusercontent.com/81661263/208217324-d49abe86-0f66-4a7f-9a64-d79e15384697.png)
 

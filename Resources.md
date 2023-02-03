@@ -135,7 +135,7 @@
 
 
 ### Salt Block
-* Nine salt can be crafted together to make a block that acts like sand
+* Nine Salt can be crafted together to make a block that acts like sand
 
 ![2023-02-01_18 09 28](https://user-images.githubusercontent.com/62686557/216672592-e57c447d-468b-4a03-af83-20fa6c1d62e7.png)
 

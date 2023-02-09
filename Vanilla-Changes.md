@@ -1,13 +1,25 @@
+# Slimes
+* Slimes can now spawn underground outside of Slime Chunks
+* They spawn more frequently the lower down in the world you are
+
+![2023-02-09_00 24 59](https://user-images.githubusercontent.com/62686557/217734536-746505c1-4cdf-43df-a0af-628d140ffd43.png)
+
+
+# Nether Portals
+* Nether Portals now play sound effects upon creation and destruction
+# The Obsidian in Nether Portal Frames now have a chance to randomly become Crying Obsidian when the portal they comprise is destroyed
+* A Bottle of Dimensional Tears can be used to ignite a nether portal
+* There is a config option (disabled by default) to disable igniting nether portals via Flint and Steel if you'd like an additional challenge
+
+![2023-02-09_00 31 36](https://user-images.githubusercontent.com/62686557/217735607-b46a3b74-9545-4439-ae23-a13e62cce89d.png)
+
+
 # Sculk
 * Sculk blocks now drop Sculk Veins when mined with shears
 * Sculk blocks can now be crafted out of Sculk Veins
 
 ![2023-02-01_22 52 50](https://user-images.githubusercontent.com/62686557/217733886-e4649ae3-3196-400c-8ee4-99a1a171fa28.png)
 
-
-# Slimes
-* Slimes can now spawn underground outside of Slime Chunks
-* They spawn more frequently the lower down in the world you are
 
 # Recovery Compass
 * The vanilla Recovery Compass crafted with echo shards and a compass that points to your most recent death point will no longer drop from your inventory when you die

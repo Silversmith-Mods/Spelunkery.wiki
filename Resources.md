@@ -14,7 +14,8 @@
 * When playing with the Create mod installed, Spelunkery's Copper Nuggets are disabled in favor of Create's
 * Raw Zinc Nuggets are added and dropped from Deepslate Zinc Ore
 
-![2023-01-15_00 02 10](https://user-images.githubusercontent.com/62686557/212525586-bf78e0b6-e37e-4e60-be9e-034ba9942b10.png)
+![2023-02-09_00 12 18](https://user-images.githubusercontent.com/62686557/217732673-9f17a19d-4e0e-4861-9bbd-75b9e52b23e9.png)
+![2023-02-09_00 13 00](https://user-images.githubusercontent.com/62686557/217732680-0fcdd513-bfb1-4629-b2bb-6d787da1cc57.png)
 
 
 ### Oreganized Compat

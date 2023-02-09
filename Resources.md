@@ -129,6 +129,15 @@
 
 ![2023-02-01_18 11 33](https://user-images.githubusercontent.com/62686557/216673074-f8c75934-b67e-40d6-8f32-05080dd9bddb.png)
 
+* Salt powder will dissolve if exposed to rain
+* if it is on top of Grass or Mycelium when it dissolves, it will convert the block it's on into Coarse Dirt
+
+![2023-02-09_00 15 56](https://user-images.githubusercontent.com/62686557/217733532-1ee8f650-be91-49d0-ac24-41d3f00a64d5.png)
+
+* Any Salt block will melt any adjacent ice
+
+![2023-02-09_00 17 26](https://user-images.githubusercontent.com/62686557/217733632-2179886b-9eba-472b-a8fc-8ed05edb8782.png)
+
 
 ### Rock Salt Blocks
 * Craft salt rocks into various building blocks including Polished, Brick, and all the slab and stair variants

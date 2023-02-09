@@ -1,6 +1,6 @@
 # Shards and Raw Nuggets
 
-### Raw Nuggets
+## Raw Nuggets
 * Iron, Gold, and Copper metals now all have Raw Nuggets
 * Copper now has a nugget which can be obtained from Copper Ingots or smelting a Raw Copper Nugget
 * The Deepslate version of each of the metal ores will drop a few extra raw nuggets when mined, incentivizing mining deep underground
@@ -9,7 +9,7 @@
 ![2023-02-09_00 08 42](https://user-images.githubusercontent.com/62686557/217732099-c0aae3ff-fff4-4522-adcc-5bc43d9b0b08.png)
 
 
-## Create Compat
+### Create Compat
 
 * When playing with the Create mod installed, Spelunkery's Copper Nuggets are disabled in favor of Create's
 * Raw Zinc Nuggets are added and dropped from Deepslate Zinc Ore
@@ -17,14 +17,14 @@
 ![2023-01-15_00 02 10](https://user-images.githubusercontent.com/62686557/212525586-bf78e0b6-e37e-4e60-be9e-034ba9942b10.png)
 
 
-## Oreganized Compat
+### Oreganized Compat
 
 * When the Oreganized mod is installed, their Deepslate Silver Ore and Deepslate Lead Ore drop Raw Nuggets that function the same as all the others
 
 ![2023-02-06_16 06 12](https://user-images.githubusercontent.com/62686557/217732067-45c71a2f-80b3-41c5-aec6-3ec16b391e29.png)
 
 
-### Lump of Coal
+## Lump of Coal
 * Coal can be crafted into eight Lumps of Coal 
 * Lumps of Coal smelt one item each
 * They also drop from Deepslate Coal Ore
@@ -32,7 +32,7 @@
 ![2023-02-03_12 03 52](https://user-images.githubusercontent.com/62686557/216675548-3321a10e-2d63-424b-9c28-8e46546bcfb8.png)
 
 
-### Gem Shards
+## Gem Shards
 * Cinnabar, Lapis Lazuli, Emeralds and Diamonds each can be crafted into nine of their respective Shards, making Shards function like Nuggets
 * Gem Shards also have Rough versions like the gems and gem blocks do which can be polished and crafted into rough gems
 * Much like the metal ores, the Deepslate variants of the gem ores will occasionally drop extra Rough Shards when mined
@@ -40,7 +40,7 @@
 ![2023-01-15_00 15 46](https://user-images.githubusercontent.com/62686557/212525942-5eac6fcd-33f2-4d3a-83ce-2c4483287971.png)
 
 
-# Sully's Mod Compat
+### Sully's Mod Compat
 * When playing with Sully's Mod installed, Rough and Polished Jade Shards are enabled.
 
 ![2023-02-03_12 06 01](https://user-images.githubusercontent.com/62686557/216675531-186eb9bc-f983-47f2-8eea-3464a50ab041.png)

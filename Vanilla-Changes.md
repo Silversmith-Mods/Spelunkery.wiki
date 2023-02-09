@@ -9,3 +9,10 @@
 * Slimes can now spawn underground outside of Slime Chunks
 * They spawn more frequently the lower down in the world you are
 
+# Recovery Compass
+* The vanilla Recovery Compass crafted with echo shards and a compass that points to your most recent death point will no longer drop from your inventory when you die
+* Instead, it stays in your your inventory, allowing you to immediately track down your death point
+
+![compass](https://user-images.githubusercontent.com/62686557/212528491-df778e79-1fc7-4b4b-9482-084eba087896.png)
+
+

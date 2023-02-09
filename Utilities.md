@@ -58,6 +58,17 @@
 ![2023-01-15_01 40 12](https://user-images.githubusercontent.com/62686557/212528799-ffeb926f-b321-459d-8647-94a82c1eb1ff.png)
 
 
+# Echo Fork
+* Right Click to detect and highlights all living entities within a configurable range (default: 16 blocks)
+* Shift Right-Click to clear the glow effect
+* Using the fork has a cooldown of 30 seconds
+* Can be found in Ancient City chests or crafted with Echo Shards, Sculk Veins and Iron
+
+![2023-02-08_23 21 38](https://user-images.githubusercontent.com/62686557/217730584-2ac09f4a-90ef-4ece-bd44-be6ddaf31ee2.png)
+
+![2023-02-08_23 20 55](https://user-images.githubusercontent.com/62686557/217730598-8abaf6ee-7601-48c6-a579-4c2e09de2985.png)
+
+
 # Recovery Compass Tweaks
 * The vanilla Recovery Compass crafted with echo shards and a compass that points to your most recent death point will no longer drop from your inventory when you die
 * Instead, it stays in your your inventory, allowing you to immediately track down your death point

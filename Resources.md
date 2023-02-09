@@ -1,15 +1,28 @@
 # Shards and Raw Nuggets
 
 ### Raw Nuggets
-* Iron and Gold Ingots can be crafted into nuggets so likewise, now too can their raw forms
+* Iron, Gold, and Copper metals now all have Raw Nuggets
+* Copper now has a nugget which can be obtained from Copper Ingots or smelting a Raw Copper Nugget
 * The Deepslate version of each of the metal ores will drop a few extra raw nuggets when mined, incentivizing mining deep underground
-* Nether Gold Ore now drops Raw Gold Nuggets
+* Nether Gold Ore also now drops Raw Gold Nuggets
 
-![2023-01-14_23 59 41](https://user-images.githubusercontent.com/62686557/212525573-fa903a4b-0758-409e-81c7-f35db427ee03.png)
+![2023-02-09_00 08 42](https://user-images.githubusercontent.com/62686557/217732099-c0aae3ff-fff4-4522-adcc-5bc43d9b0b08.png)
 
-* When playing with the Create Mod installed, Raw Copper Nuggets are enabled as well as Raw Zinc Nuggets to fill out the sets
+
+## Create Compat
+
+* When playing with the Create mod installed, Spelunkery's Copper Nuggets are disabled in favor of Create's
+* Raw Zinc Nuggets are added and dropped from Deepslate Zinc Ore
 
 ![2023-01-15_00 02 10](https://user-images.githubusercontent.com/62686557/212525586-bf78e0b6-e37e-4e60-be9e-034ba9942b10.png)
+
+
+## Oreganized Compat
+
+* When the Oreganized mod is installed, their Deepslate Silver Ore and Deepslate Lead Ore drop Raw Nuggets that function the same as all the others
+
+![2023-02-06_16 06 12](https://user-images.githubusercontent.com/62686557/217732067-45c71a2f-80b3-41c5-aec6-3ec16b391e29.png)
+
 
 ### Lump of Coal
 * Coal can be crafted into eight Lumps of Coal 
@@ -26,6 +39,8 @@
 
 ![2023-01-15_00 15 46](https://user-images.githubusercontent.com/62686557/212525942-5eac6fcd-33f2-4d3a-83ce-2c4483287971.png)
 
+
+# Sully's Mod Compat
 * When playing with Sully's Mod installed, Rough and Polished Jade Shards are enabled.
 
 ![2023-02-03_12 06 01](https://user-images.githubusercontent.com/62686557/216675531-186eb9bc-f983-47f2-8eea-3464a50ab041.png)

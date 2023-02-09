@@ -7,7 +7,7 @@
 
 # Nether Portals
 * Nether Portals now play sound effects upon creation and destruction
-# The Obsidian in Nether Portal Frames now have a chance to randomly become Crying Obsidian when the portal they comprise is destroyed
+* The Obsidian in Nether Portal Frames now have a chance to randomly become Crying Obsidian when the portal they comprise is destroyed
 * A Bottle of Dimensional Tears can be used to ignite a nether portal
 * There is a config option (disabled by default) to disable igniting nether portals via Flint and Steel if you'd like an additional challenge
 

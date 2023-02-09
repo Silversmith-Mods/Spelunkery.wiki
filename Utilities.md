@@ -65,7 +65,6 @@
 * Can be found in Ancient City chests or crafted with Echo Shards, Sculk Veins and Iron
 
 ![2023-02-08_23 21 38](https://user-images.githubusercontent.com/62686557/217730584-2ac09f4a-90ef-4ece-bd44-be6ddaf31ee2.png)
-
 ![2023-02-08_23 20 55](https://user-images.githubusercontent.com/62686557/217730598-8abaf6ee-7601-48c6-a579-4c2e09de2985.png)
 
 

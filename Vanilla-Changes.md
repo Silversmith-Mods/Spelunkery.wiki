@@ -5,6 +5,13 @@
 ![2023-02-09_00 24 59](https://user-images.githubusercontent.com/62686557/217734536-746505c1-4cdf-43df-a0af-628d140ffd43.png)
 
 
+# Anvil Restoration
+* Right-clicking a damaged anvil with an Iron Ingot will repair it by one stage
+* Anvil Repair Items is controlled by an item tag so you can customize what is used to repair anvils
+
+![2023-02-10_18 46 37](https://user-images.githubusercontent.com/62686557/218227784-fc0f72cd-5dc7-4611-a7e0-4a44e4a7b752.png)
+
+
 # Nether Portals
 * Nether Portals now play sound effects upon creation and destruction
 * The Obsidian in Nether Portal Frames now have a chance to randomly become Crying Obsidian when the portal they comprise is destroyed

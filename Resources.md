@@ -65,6 +65,7 @@
 ### Diamond Grindstone
 * Diamonds and Emeralds can only be ground on a Diamond Grindstone, crafted with Rough Diamond Shards and Deepslate
 * The Diamond Grindstone retains all functionality of the normal grindstone, including polishing other rough gems
+* It has the additional ability to grind Curse enchantments off of items
 * Each time you polish something with a Diamond Grindstone, there is a 5% chance it will increase its "Depleted" level by one
 * Once a Diamond Grindstone reaches Depleted 3, it can no longer polish rough diamonds or emeralds
 * Shift right-clicking a depleted Diamond Grindstone with a Rough Diamond Shard will restore it by one Depletion stage at a time

@@ -8,6 +8,7 @@
 * You can drink the bottle to return to your spawn point
 * Using a bottle on a hollow frame of obsidian of adequate size, will open a portal to the nether
 * You can empty and fill cauldrons with Bottles o' Dimensional Tears
+* Can be found in Ruined Portal loot chests
 
 ## Bucket of Dimensional Tears
 * Can be obtained by using an empty bucket on a cauldron full of Dimensional Tears

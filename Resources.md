@@ -105,53 +105,16 @@
 
 
 # Pink Salt
-* Underground mineral that generates in stripes and clusters at high elevations in mountainous biomes
+* A mineral that can take several different forms including a powder, a crystal and multiple blocks
+* Its raw and crystalline forms can be found naturally in stripes and clusters at high elevations in mountainous biomes
+* Its various forms have a number of [unique properties](https://github.com/AstralOrdana/Spelunkery/wiki/Pink-Salt).
 
 ![2023-01-31_10 14 32](https://user-images.githubusercontent.com/62686557/216679580-6232c448-6d9a-4287-afb8-c9bdbf3e9117.png)
-
-* Rock Salt can also be created by throwing Salt into a bucket of water placed above a Fire or Campfire
-
-![2023-02-01_18 11 33](https://user-images.githubusercontent.com/62686557/216673074-f8c75934-b67e-40d6-8f32-05080dd9bddb.png)
-
-* Salt powder will dissolve if exposed to rain
-* if it is on top of Grass or Mycelium when it dissolves, it will convert the block it's on into Coarse Dirt
-
-![2023-02-09_00 15 56](https://user-images.githubusercontent.com/62686557/217733532-1ee8f650-be91-49d0-ac24-41d3f00a64d5.png)
-
-* Any Salt block will melt any adjacent ice
-
-![2023-02-09_00 17 26](https://user-images.githubusercontent.com/62686557/217733632-2179886b-9eba-472b-a8fc-8ed05edb8782.png)
-
-
-### Rock Salt Blocks
-* Craft salt rocks into various building blocks including Polished, Brick, and all the slab and stair variants
-* Rock Salt can also be used to make a Salt Lamp, a light toggleable by right-click that can be placed on the ground or hung from the ceiling
-
-![image](https://user-images.githubusercontent.com/81661263/208008653-141becc4-c8d9-4736-b940-e59d9edb88ad.png)
-
-### Salt
-* Using a Rock Salt crystal on a Grindstone will create Salt in the form of a powder, which can be placed like redstone.
-* Salt is impassable to Undead creatures, enabling you to trap them by encircling them with salt
-
-![salt](https://user-images.githubusercontent.com/62686557/211241396-0272fd97-c935-4a4a-81ab-6f0449c1ce8f.png)
-
-
-### Bucket of Salt
-* Smelting a Bucket of Water in a Furnace or combining a Bucket with eight Salt will produce a Bucket of Salt
-* Buckets of Salt can be used to place down eight piles of salt
-
-![2023-02-01_18 08 37](https://user-images.githubusercontent.com/62686557/216672628-21725c58-de59-4d13-8842-15bd56571a45.png)
-
-
-### Salt Block
-* Nine Salt can be crafted together to make a block that acts like sand
-
-![2023-02-01_18 09 28](https://user-images.githubusercontent.com/62686557/216672592-e57c447d-468b-4a03-af83-20fa6c1d62e7.png)
 
 
 # Nephrite
 * A dark green stone found in small boulders deep underground, encased by Tuff and surrounding something more sinister in its core
-* Can be crafted into various useful tools and components
+* Can be crafted into various useful [tools](https://github.com/AstralOrdana/Spelunkery/wiki/Utilities#nephrite-charm) and [components](https://github.com/AstralOrdana/Spelunkery/wiki/Nephrite-XP-Storage)
 
 ![2023-01-15_00 39 58](https://user-images.githubusercontent.com/62686557/212526755-0a4bd141-2f61-411c-8264-73700b38449a.png)
 
@@ -167,21 +130,6 @@
 
 
 ### Magnetite Chunk
-* Drops from Magnetite Blocks, used to craft other items.
+* Drops from Magnetite Blocks, used to craft various [utilities](https://github.com/AstralOrdana/Spelunkery/wiki/Utilities#magnetic-compass)
 
 ![2023-02-01_17 38 23](https://user-images.githubusercontent.com/62686557/216192483-e2b7200a-e2f7-40d1-887c-0e254a918a13.png)
-
-
-### Item Magnet
-* Crafted from Magnetite Chunks and Cinnabar
-* When activated by right click, draws nearby items toward the player
-
-![2023-02-01_17 39 13](https://user-images.githubusercontent.com/62686557/216192499-04c0bdef-99fe-4644-a137-e49d88de4060.png)
-
-
-### Magnetic Compass
-* Always points north and displays the player's current X and Z coordinates when right-clicked
-* Its magnetism can be interfered with if there is a strong magnetic field nearby which can be caused by Magnetite blocks
-* If there is a Magnetite block within 128 blocks, the compass will point toward it instead of north
-
-![2023-02-01_17 40 11](https://user-images.githubusercontent.com/62686557/216193068-04327755-9f45-4730-a9bf-33961cb89cbb.png)

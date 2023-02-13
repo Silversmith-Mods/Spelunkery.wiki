@@ -32,6 +32,9 @@
 # Lodestones
 * Lodestones now have an alternate crafting recipe using a [Magnetite Block](https://github.com/AstralOrdana/Spelunkery/wiki/Resources#magnetite-block) instead of Netherite
 
+![2023-02-13_15 06 46](https://user-images.githubusercontent.com/62686557/218574959-51bc18c4-ebcd-4e63-bae2-56770e4b32ee.png)
+
+
 # Slimes
 * Slimes can now spawn underground outside of Slime Chunks
 * They spawn more frequently the lower down in the world you are

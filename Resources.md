@@ -23,6 +23,7 @@
 * When the Oreganized mod is installed, their Deepslate Silver Ore and Deepslate Lead Ore drop Raw Nuggets that function the same as all the others
 
 ![2023-02-06_16 06 12](https://user-images.githubusercontent.com/62686557/217732067-45c71a2f-80b3-41c5-aec6-3ec16b391e29.png)
+![2023-02-13_13 43 21](https://user-images.githubusercontent.com/62686557/218560742-b41953d2-a5b0-4e8b-b843-747184827c66.png)
 
 
 ## Lump of Coal
@@ -45,6 +46,7 @@
 * When playing with Sully's Mod installed, Rough and Polished Jade Shards are enabled.
 
 ![2023-02-03_12 06 01](https://user-images.githubusercontent.com/62686557/216675531-186eb9bc-f983-47f2-8eea-3464a50ab041.png)
+![2023-02-13_13 49 19](https://user-images.githubusercontent.com/62686557/218560781-2af51676-6809-4565-990c-5f769b0711ef.png)
 
 
 # Rough Gemstones

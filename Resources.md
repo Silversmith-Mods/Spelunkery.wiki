@@ -22,7 +22,7 @@
 
 * When the Oreganized mod is installed, their Deepslate Silver Ore and Deepslate Lead Ore drop Raw Nuggets that function the same as all the others
 
-![2023-02-06_16 06 12](https://user-images.githubusercontent.com/62686557/217732067-45c71a2f-80b3-41c5-aec6-3ec16b391e29.png)
+![2023-02-13_13 54 51](https://user-images.githubusercontent.com/62686557/218561210-51b5b2cc-aa04-4898-882e-dfd435b5d8c2.png)
 ![2023-02-13_13 43 21](https://user-images.githubusercontent.com/62686557/218560742-b41953d2-a5b0-4e8b-b843-747184827c66.png)
 
 

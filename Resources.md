@@ -22,8 +22,8 @@
 
 * When the Oreganized mod is installed, their Deepslate Silver Ore and Deepslate Lead Ore drop Raw Nuggets that function the same as all the others
 
-![2023-02-13_13 54 51](https://user-images.githubusercontent.com/62686557/218561210-51b5b2cc-aa04-4898-882e-dfd435b5d8c2.png)
-![2023-02-13_13 43 21](https://user-images.githubusercontent.com/62686557/218560742-b41953d2-a5b0-4e8b-b843-747184827c66.png)
+![2023-02-13_13 55 43](https://user-images.githubusercontent.com/62686557/218561675-9a1f1261-a0b6-436e-96ea-8ef1eeadc168.png)
+![2023-02-13_13 57 04](https://user-images.githubusercontent.com/62686557/218561688-0e67f15d-69a4-4697-87e3-f519fe95217b.png)
 
 
 ## Lump of Coal

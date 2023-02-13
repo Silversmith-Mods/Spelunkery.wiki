@@ -1,3 +1,13 @@
+# Ores
+* Some ores have had their drops changed to expand the progression related to material processing
+* Redstone, Lapis, Emerald and Diamond ores have had their drops changed to be Rough Cinnabar, Rough Lazurite, Rough Emeralds and Rough Diamonds respectively
+* The Deepslate variants of all ores now have a chance to drop additional items when mined
+* Metal ores drop Raw Nuggets, gem ores drop Rough Shards
+
+![2023-01-15_00 15 46](https://user-images.githubusercontent.com/62686557/218367485-a239dda9-28bb-4981-8181-33ab495cdd04.png)
+![2023-02-09_00 08 42](https://user-images.githubusercontent.com/62686557/218367490-0276d66b-3517-4029-a73c-ee55dce86cac.png)
+
+
 # Slimes
 * Slimes can now spawn underground outside of Slime Chunks
 * They spawn more frequently the lower down in the world you are

@@ -42,6 +42,12 @@
 ![2023-02-09_00 24 59](https://user-images.githubusercontent.com/62686557/217734536-746505c1-4cdf-43df-a0af-628d140ffd43.png)
 
 
+# Rotten Flesh
+* Rotten Flesh can now be crafted into leather by combining it with Salt
+
+![2023-02-13_15 10 00](https://user-images.githubusercontent.com/62686557/218575314-948dfb31-2082-4e9b-88b2-f6845f209fd9.png)
+
+
 # Anvil Restoration
 * Right-clicking a damaged anvil with an Iron Ingot will repair it by one stage
 * Anvil Repair Items is controlled by an item tag so you can customize what is used to repair anvils

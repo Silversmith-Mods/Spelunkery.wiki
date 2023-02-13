@@ -1,3 +1,8 @@
+
+* Rock Salt can also be created by throwing Salt into a bucket of water placed above a Fire or Campfire
+
+![2023-02-01_18 11 33](https://user-images.githubusercontent.com/62686557/216673074-f8c75934-b67e-40d6-8f32-05080dd9bddb.png)
+
 # Salt
 * Salt powder will dissolve if exposed to rain
 * if it is on top of Grass or Mycelium when it dissolves, it will convert the block it's on into Coarse Dirt

@@ -1,5 +1,16 @@
+## Salt
+* Salt is a mineral that can take several different forms including a powder, a crystal and multiple blocks
+* Its raw and crystalline forms can be found naturally in stripes and clusters at high elevations in mountainous biomes
 
-* Rock Salt can also be created by throwing Salt into a bucket of water placed above a Fire or Campfire
+![2023-02-13_13 36 56](https://user-images.githubusercontent.com/62686557/218573430-3b0c3a6d-9cfc-4d25-907c-45d8ac24743b.png)
+
+* Mining raw salt blocks will give you Rock Salt items that can be crafted into blocks
+* Grinding Rock Salt on a Grindstone will give you Salt in powder form
+* Rock Salt can also be created by throwing powdered Salt into a bucket of water placed above a Fire or Campfire
+
+![2023-01-31_10 14 32](https://user-images.githubusercontent.com/62686557/216679580-6232c448-6d9a-4287-afb8-c9bdbf3e9117.png)
+
+
 
 ![2023-02-01_18 11 33](https://user-images.githubusercontent.com/62686557/216673074-f8c75934-b67e-40d6-8f32-05080dd9bddb.png)
 

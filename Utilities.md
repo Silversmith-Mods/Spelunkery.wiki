@@ -52,8 +52,9 @@
 
 
 # Bottle o' Dimensional Tears
-* The Bottle o' Dimensional Tears, obtained by right-clicking a block of Crying Obsidian or a Charged Respawn Anchor with a glass bottle
-* It will teleport you to your spawnpoint when drunk
+* Can be obtained by using an empty bottle on Crying Obsidian or a Charged Respawn Anchor
+* Can be used in place of a Flint and Steel to ignite a nether portal
+* Drinking a bottle will teleport you to your spawnpoint, even across dimensions 
 
 ![2023-01-15_01 40 12](https://user-images.githubusercontent.com/62686557/212528799-ffeb926f-b321-459d-8647-94a82c1eb1ff.png)
 

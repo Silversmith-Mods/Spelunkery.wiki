@@ -20,10 +20,11 @@
 # Oreganized
 * When the Oreganized is installed, Spelunkery adds Raw Lead and Raw Silver nuggets that drop from Deepslate Lead and Silver Ore respectively, naturally they can also be crafted from their respective Raw metal item
 
-![2023-02-13_13 43 21](https://user-images.githubusercontent.com/62686557/218560817-2c6adcce-439f-4186-9e5c-c9b51cd49ae9.png)
+![2023-02-13_13 57 04](https://user-images.githubusercontent.com/62686557/218567334-1edf9247-bf24-4632-8713-d42594c43721.png)
 
 
 # Hammer and Chisel compat
 * Shift right-clicking a brick block with a Hammer and Chisel will convert a block to its chiseled form if there is one available
-* Spelunkery has built-in support for chiseled blocks from a number of blocks including Quark, Malum and Botania
+* Spelunkery has built-in support for chiseled blocks from a number of blocks including Quark, Malum, Botania, Sully's Mod and Oreganized
 * To request support for an additional mod, contact us on our Discord server
+

@@ -24,6 +24,11 @@
 
 ![2023-02-09_00 15 56](https://user-images.githubusercontent.com/62686557/217733532-1ee8f650-be91-49d0-ac24-41d3f00a64d5.png)
 
+* Salt can also be used to cure Rotten Flesh into Leather
+
+![2023-02-13_15 10 00](https://user-images.githubusercontent.com/62686557/218575431-e5a7765e-296e-4875-80c4-d133fe6210fa.png)
+
+
 ### Bucket of Salt
 * Smelting a Bucket of Water in a Furnace or combining a Bucket with eight Salt will produce a Bucket of Salt
 * Buckets of Salt can be used to place down eight piles of salt

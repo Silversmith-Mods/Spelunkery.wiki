@@ -75,6 +75,15 @@
 ![2023-01-14_23 50 00](https://user-images.githubusercontent.com/62686557/212525540-1b83a4bc-e3d7-46b2-baa5-8e4860b0124b.png)
 
 
+# M'ores
+* In addition to the Stone and Deepslate ores found in vanilla, Spelunkery provides variants of each ore for Granite, Andesite, Diorite and Tuff
+* These ores function the same as their traditional counterparts; Granite, Andesite, and Diorite share properties with Stone while Tuff is more similar to Deepslate
+* These ores will generate underground wherever an ore deposit intersects with any of the stone type variants
+* Spelunkery also provides ore variants for some popular mods with new ores including Jade from Sully's Mod, Silver and Lead from Oreganized and the Create mod's Zinc
+
+![image](https://user-images.githubusercontent.com/62686557/221013077-71898223-ab1a-4e86-9601-86e81f3efcd5.png)
+
+
 # Ore Veins
 * These ores and others can also be found in large veins in various places throughout the world
 

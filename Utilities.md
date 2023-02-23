@@ -81,3 +81,13 @@
 * Shift right clicking a brick block will convert it to its chiseled form if it has one
 
 ![2023-02-01_17 57 18](https://user-images.githubusercontent.com/62686557/216196608-07108484-6941-4cb0-8c7f-8e2512afb632.png)
+
+
+# Compression Blast Miner
+* Crafted with Netherite, Iron and Obsidian, the Compression Blast Miner or CBM is a directional block that you can prime by right-clicking it with TNT
+* Powering the CBM once primed will initiate an explosion directed at whatever block the CBM is facing
+* The explosion created by the CBM is strong enough to break nearly any block (including Bedrock)
+
+![2023-02-23_13 33 12](https://user-images.githubusercontent.com/62686557/221011730-157034f2-0d68-4a0c-aa78-1163ee555791.png)
+![2023-02-23_13 35 02](https://user-images.githubusercontent.com/62686557/221011732-5b58989b-70fb-40c8-bf98-b3cfc3c1b222.png)
+![2023-02-23_13 35 36](https://user-images.githubusercontent.com/62686557/221011818-b39b313e-d3fc-46cb-89cd-4c2ec99c6961.png)

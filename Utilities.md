@@ -76,9 +76,12 @@
 ![compass](https://user-images.githubusercontent.com/62686557/212528491-df778e79-1fc7-4b4b-9482-084eba087896.png)
 
 # Hammer and Chisel
-* Hammer and Chisels can be crafted from Flint or Obsidian, determining their durability and mining level.
-* They instantly break any block within their mining level that's mining tool is a pickaxe and drop the block as if mined with silk touch
-* Shift right clicking a brick block will convert it to its chiseled form if it has one
+* Hammer and Chisels can be crafted from Flint or Obsidian, determining their durability and mining level
+* They are used by holding down right-click like a bow and releasing when fully charged
+* Target a block and release the tool to use it
+* They can only break blocks that are usually mined with a pickaxe that are also within the mining tier of your Hammer and Chisel
+* The item they drop is what the block would drop if mined by a tool with Silk Touch
+* If you are crouching when you release right click and you are targeting a brick block, it will convert it to its chiseled form if it has one
 
 ![2023-02-01_17 57 18](https://user-images.githubusercontent.com/62686557/216196608-07108484-6941-4cb0-8c7f-8e2512afb632.png)
 

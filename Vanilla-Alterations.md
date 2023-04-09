@@ -55,6 +55,14 @@
 ![2023-02-10_18 46 37](https://user-images.githubusercontent.com/62686557/218227784-fc0f72cd-5dc7-4611-a7e0-4a44e4a7b752.png)
 
 
+# Dangerous Stonecutters
+* Stonecutters will now deal damage to any entity standing on top of them
+* They have a custom death message to go along with this
+
+![2023-04-08_19 18 52](https://user-images.githubusercontent.com/62686557/230748045-649463fb-d7e7-4379-9c3b-6640190958ec.png)
+![2023-04-08_19 19 08](https://user-images.githubusercontent.com/62686557/230748047-431561ed-1c5f-44a4-ae46-1ff3a1f97050.png)
+
+
 # Nether Portals
 * Nether Portals now play sound effects upon creation and destruction
 * The Obsidian in Nether Portal Frames now have a chance to randomly become Crying Obsidian when the portal they comprise is destroyed

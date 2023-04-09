@@ -9,6 +9,7 @@
 # Wooden Rails
 * Wooden Rails can be placed similar to scaffolding in the sense that depending on the direction you face, their placement will continue down the rail line
 * Wooden Rails can also extend over air gaps without support, making them ideal for crossing ravines
+* Minecarts travelling across Wooden rails will shake slightly as it is a rickety ride
 
 ![rails](https://user-images.githubusercontent.com/62686557/212528587-4fd1e374-9b19-422b-8941-116dbe58fc6e.png)
 

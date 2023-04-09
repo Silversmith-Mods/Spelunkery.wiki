@@ -91,6 +91,6 @@
 * Powering the CBM once primed will initiate an explosion directed at whatever block the CBM is facing
 * The explosion created by the CBM is strong enough to break nearly any block (including Bedrock)
 
-![2023-02-23_13 33 12](https://user-images.githubusercontent.com/62686557/221011730-157034f2-0d68-4a0c-aa78-1163ee555791.png)
-![2023-02-23_13 35 02](https://user-images.githubusercontent.com/62686557/221011732-5b58989b-70fb-40c8-bf98-b3cfc3c1b222.png)
-![2023-02-23_13 35 36](https://user-images.githubusercontent.com/62686557/221011818-b39b313e-d3fc-46cb-89cd-4c2ec99c6961.png)
+![2023-04-08_19 06 07](https://user-images.githubusercontent.com/62686557/230747622-fc193705-2578-468f-947f-e299b0371095.png)
+![2023-04-08_19 07 40](https://user-images.githubusercontent.com/62686557/230747636-4acbbae3-792e-444a-942d-3b8b0e543afb.png)
+![2023-04-08_19 06 25](https://user-images.githubusercontent.com/62686557/230747643-82906f2d-31ea-4bc1-bb4a-b0ebb25452c4.png)

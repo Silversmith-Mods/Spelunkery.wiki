@@ -87,6 +87,20 @@
 ![2023-02-01_17 57 18](https://user-images.githubusercontent.com/62686557/216196608-07108484-6941-4cb0-8c7f-8e2512afb632.png)
 
 
+# Mine-o-mite
+* Crafted with Paper, Clay, and Gunpowder, Mine-o-mite can be placed on the ground or thrown
+* When primed with a Flint and Steel, it will become ignited and explode after a few seconds
+* Up to nine Mine-o-mite can be placed in the space of one block, the more sticks in one block the larger an explosion it will create
+* When thrown, the Mine-o-mite will place against whatever block it hits
+* If thrown while Flint and Steel is held in the offhand, the Mine-o-mite will explode upon contact with any surface
+
+![2023-04-08_18 59 28](https://user-images.githubusercontent.com/62686557/230748204-4fbf17a0-0e37-4b5c-84c8-9b23338bd9f8.png)
+![2023-04-08_18 59 33](https://user-images.githubusercontent.com/62686557/230748207-1f86f19a-ac4e-4896-8773-c21076af5056.png)
+![2023-04-08_18 59 58](https://user-images.githubusercontent.com/62686557/230748208-92989c3c-2aed-441c-8849-f0a5ac90e772.png)
+![2023-04-08_19 00 09](https://user-images.githubusercontent.com/62686557/230748209-c9dfeea8-1cab-4cf2-89c6-3d45828b8803.png)
+![2023-04-08_19 33 05](https://user-images.githubusercontent.com/62686557/230748237-37ea250a-9886-43b2-8824-c9ebd3aa14a8.png)
+
+
 # Compression Blast Miner
 * Crafted with Netherite, Iron and Obsidian, the Compression Blast Miner or CBM is a directional block that you can prime by right-clicking it with TNT
 * Powering the CBM once primed will initiate an explosion directed at whatever block the CBM is facing

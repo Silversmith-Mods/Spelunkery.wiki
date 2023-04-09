@@ -105,14 +105,17 @@
 * Large Coal Veins can be found in Swamps and consist of flat, strata-like sheets of coal ore, coal blocks and Smooth Basalt Diamond Ore
 ![coal vein](https://user-images.githubusercontent.com/62686557/211238154-75e84371-f011-4d90-a8dc-ed6b85e39499.png)
 
+### Rare Diamond Clusters
+* Deep underground, you may rarely find concentrations of Diamond Ore and Rough Diamond Blocks, always adjacent to or very near Lava
+![2023-01-15_00 36 24](https://user-images.githubusercontent.com/62686557/212526630-ec053b2b-af56-4597-8de7-91af58477b61.png)
+
 ### Large Gold Veins 
 * Large Gold Veins can be found throughout the nether in random clusters consisting of Nether Gold Ore and Raw Gold Blocks
 ![gold vein](https://user-images.githubusercontent.com/62686557/211238702-af6f17c6-103d-40bd-b5f7-12ce000ca47a.png)
 
-### Rare Diamond Clusters
-* Deep underground, you may rarely find concentrations of Diamond Ore and Rough Diamond Blocks, always adjacent to or very near Lava
-
-![2023-01-15_00 36 24](https://user-images.githubusercontent.com/62686557/212526630-ec053b2b-af56-4597-8de7-91af58477b61.png)
+### Quartz Geodes
+* Quartz geodes comprised of Netherrack, Blackstone, Nether Quartz Ore and Rough Quartz Blocks can be found throughout the nether.
+![2023-04-08_19 03 41](https://user-images.githubusercontent.com/62686557/230748103-27ac6b68-5c81-468c-bfbc-ea557f13e561.png)
 
 
 # Pink Salt

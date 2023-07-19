@@ -8,10 +8,11 @@
 
 ## Bottle o' Dimensional Tears
 * Can be obtained by using an empty bottle on Crying Obsidian or on a Respawn Anchor charged with Glowstone
-* You can drink the bottle to return to your spawn point
+* If you obtained the bottle from a charged Respawn Anchor, it will teleport you back to that anchor when drunk (regardless if your spawn is set there)
+* Drinking a bottle from anywhere else will return you to your spawn point
 * Using a bottle on a hollow frame of obsidian of adequate size, will open a portal to the nether
 * You can empty and fill cauldrons with Bottles o' Dimensional Tears
-* Can be found in Ruined Portal loot chests
+* You will always find one Bottle o' Dimensional Tears in each Ruined Portal loot chest
 
 ![2023-02-13_13 09 03](https://user-images.githubusercontent.com/62686557/218551690-35126f65-7dc0-474b-a908-e84ff6c0be7a.png)
 

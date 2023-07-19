@@ -16,6 +16,7 @@
 ## Salt
 * Salt can be placed on the ground in the form of piles and lines
 * Salt is impassable to Undead creatures, enabling you to trap them by encircling them with salt
+* Salt can be washed away by flowing water
 
 ![salt](https://user-images.githubusercontent.com/62686557/211241396-0272fd97-c935-4a4a-81ab-6f0449c1ce8f.png)
 
@@ -52,3 +53,7 @@
 
 ![2023-02-09_00 17 26](https://user-images.githubusercontent.com/62686557/217733632-2179886b-9eba-472b-a8fc-8ed05edb8782.png)
 
+## Rock Salt Illumination
+* When any rock salt block is adjacent to a light source block, it will become illuminated
+* Illumination will be transferred to all adjacent rock salt blocks with a distance the same as the strength of the original light source
+* Illuminated salt blocks emit a comparator output equal to the distance from the nearest light source

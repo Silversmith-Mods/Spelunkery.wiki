@@ -42,6 +42,7 @@
 # Item Magnet
 * Crafted from Magnetite Chunks and Cinnabar
 * When activated by right click, draws nearby items toward the player
+* Activated Item Magnets in Item Frames will also draw in items, useful for automatic farms
 
 ![2023-02-01_17 39 13](https://user-images.githubusercontent.com/62686557/216192499-04c0bdef-99fe-4644-a137-e49d88de4060.png)
 

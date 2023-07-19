@@ -14,6 +14,7 @@
 
 ### Nephrite Fountain
 * Nephrite Fountains drain the Charge from Carved Nephrite it is placed on and converts it into XP orbs when it is powered with a redstone signal
+* If a Nephrite Fountain is adjacent to charged Carved Nephrite, it can be right-clicked with a glass bottle and the charge will be exhanged for a bottle of XP
 
 ![2023-01-15_01 07 14](https://user-images.githubusercontent.com/62686557/212527772-553c72e7-d1fa-404f-a5d2-f2041d7f974c.png)
 

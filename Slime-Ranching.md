@@ -29,6 +29,6 @@
 
 
 # Slimey Alchemy
-* Tossing a Slime Ball into a full cauldron of water, will consume all of the water and summon a new baby slime
+* Tossing a Slime Block into a full cauldron of water, will consume all of the water and summon a new baby slime
 
 ![2023-02-23_13 29 16](https://user-images.githubusercontent.com/62686557/221010615-74481b11-d274-4e1e-8170-084df4ffed57.png)

@@ -1,7 +1,7 @@
 ## Magnetite Block
-* Magnetite generates in small clusters underground, surrounded by Lava and Deepslate iron, encased in a shell of Obsidian
-* Drops Magnetite Chunks and can only be obtained by using Silk Touch or a Hammer and Chisel
-* Can be crafted into a Lodestone by combining with Chiseled Stone Bricks and Cinnabar
+* Magnetite generates very rarely in special forms of large Iron veins
+* In the nether it generates in balls surrounded by Lava and Deepslate iron, encased in a shell of Obsidian
+* Magnetic compasses are drawn toward it, even if placed by a player
 
 ![2023-07-23_15 27 21](https://github.com/AstralOrdana/Spelunkery/assets/62686557/263bc5b7-cd79-4115-8854-095186ce0824)
 
@@ -16,15 +16,16 @@
 
 ## Magnetic Compass
 * Always points north and displays the player's current X and Z coordinates when right-clicked
-* Its magnetism can be interfered with if there is a strong magnetic field nearby which can be caused by Magnetite blocks
-* If there is a Magnetite block within 128 blocks, the compass will point toward it instead of north
-* Crafted by combining a Compass and a Magnetite Chunk in a Smithing Table
+* Its magnetism can be interfered with if there is a strong magnetic field nearby caused by Raw Magnetite blocks
+* If there is a Raw Magnetite block within 128 blocks, the compass will point toward it instead of north
+* Crafted by combining a Compass and a Magnetite Chunk in a Smithing Table (or four raw magnetite and one redstone in 1.20+)
 
 ![2023-07-23_15 31 42](https://github.com/AstralOrdana/Spelunkery/assets/62686557/c0be7078-de96-41e1-b82b-fddd0152b77c)
 
 
 ## Item Magnet
 * Crafted from Magnetite Chunks and Cinnabar
-* When activated by right click, draws nearby items toward the player
+* When activated by right click, nearby items are toward the player
+* If placed in an item frame, nearby items will be drawn toward it if active
 
 ![2023-07-23_15 32 44](https://github.com/AstralOrdana/Spelunkery/assets/62686557/a817e4a2-e57e-4115-b282-dd441d0669d1)

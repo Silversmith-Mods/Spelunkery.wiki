@@ -37,6 +37,7 @@
 * Will become a patch of huge Bubcaps if a stack of 8 bubs is bonemealed
 
 ![2023-01-08_21 40 10](https://user-images.githubusercontent.com/62686557/211237684-254665bd-502b-4ad9-9cac-6a8024cac602.png)
+![2023-07-23_15 53 59](https://github.com/AstralOrdana/Spelunkery/assets/62686557/7136a4f3-9311-4b5f-8ad9-74366bd3e4e2)
 
 
 ### Sporophytes & Tall Sporophytes:

@@ -1,8 +1,10 @@
 ### Conk Fungus:
 * On logs on the surface, walls in near-surface caves and in Abandoned Mineshafts
 * Source of wood while in caves, Interchangeable with Wood Planks in most recipes
+* Will become giant if bonemealed
 
-![conk fungi](https://user-images.githubusercontent.com/62686557/211235524-974fc070-77e9-4082-9568-0311783fcfb7.png)
+![2023-07-23_15 36 36](https://github.com/AstralOrdana/Spelunkery/assets/62686557/ac446097-ddea-4dd2-a315-3240fc90dd3c)
+
 
 ### Inkcap Mushrooms
 * On cave floors everywhere, Pale Inkcaps generate below y=0
@@ -32,6 +34,7 @@
 
 ### Milly Bubcap:
 * Quite rare but can appear anywhere underground. Can stack up to 8 bubs in a single block similar to Candles or Sea Pickles
+* Will become a patch of huge Bubcaps if a stack of 8 bubs is bonemealed
 
 ![2023-01-08_21 40 10](https://user-images.githubusercontent.com/62686557/211237684-254665bd-502b-4ad9-9cac-6a8024cac602.png)
 

@@ -1,4 +1,4 @@
-# Shards and Raw Nuggets
+# Shards, Raw Nuggets, and Pebbles
 
 ## Raw Nuggets
 * Iron, Gold, and Copper metals now all have Raw Nuggets
@@ -41,6 +41,14 @@
 * Much like the metal ores, the Deepslate variants of the gem ores will occasionally drop extra Rough Shards when mined
 
 ![2023-01-15_00 15 46](https://user-images.githubusercontent.com/62686557/212525942-5eac6fcd-33f2-4d3a-83ce-2c4483287971.png)
+
+
+## Pebbles
+* Pebbles come in six types; Cobblestone, Deepslate, Netherrack, Basalt, Blackstone, and End Stone
+* 9 Pebbles can be crafted from their respective stone type and 9 of them can be made back into that stone
+* They can be thrown like snowballs and if they hit an entity, they will knock it back but deal no damage
+
+![2023-12-16_15 25 32](https://github.com/AstralOrdana/Spelunkery/assets/62686557/56599c0f-3326-465c-9171-87690ba1b1a1)
 
 
 ### Sully's Mod Compat
@@ -117,6 +125,14 @@
 ### Quartz Geodes
 * Quartz geodes comprised of Netherrack, Blackstone, Nether Quartz Ore and Rough Quartz Blocks can be found throughout the nether.
 ![2023-04-08_19 03 41](https://user-images.githubusercontent.com/62686557/230748103-27ac6b68-5c81-468c-bfbc-ea557f13e561.png)
+
+
+# Spring Water
+* Spring Water is a rare resource that only generates in the highest mountaintops
+* It has natural healing properties but it cannot be made into an infinite source
+* When a magma block is placed below it, it will attempt to boil upward through the ceiling, if there are natural blocks in its way it will burrow through until it breaks through to the surface above
+
+![hot_spring](https://github.com/AstralOrdana/Spelunkery/assets/62686557/1fccd2e3-116c-4b72-aabd-9406971c077a)
 
 
 # Pink Salt

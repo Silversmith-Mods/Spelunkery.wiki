@@ -18,6 +18,13 @@
 ![2023-01-15_00 29 03](https://user-images.githubusercontent.com/62686557/212526422-06cb3e9f-a6a6-4eeb-a869-fd1bcf741e0b.png)
 
 
+# Dusty Corridors
+* Mineshafts will now contain dust piles
+* Some corridors are full of dust and rarely a Dust Bunny spawner
+
+![dusty_corridor](https://github.com/AstralOrdana/Spelunkery/assets/62686557/9a2904cd-c25c-44e4-af9c-9b70610dab49)
+
+
 # Crevasse Carvers
 * The Crevasse type carvers from the experimental worldgen snapshots have been re-implemented into spelunkery with their shapes slightly tweaked
 
@@ -38,7 +45,7 @@
 
 
 # Rotten Flesh
-* Rotten Flesh can now be crafted into leather by combining it with Salt
+* Rotten Flesh can now be crafted into leather by combining it with Salt or Saltpeter
 
 ![2023-02-13_15 10 00](https://user-images.githubusercontent.com/62686557/218575314-948dfb31-2082-4e9b-88b2-f6845f209fd9.png)
 
@@ -48,14 +55,6 @@
 * Anvil Repair Items is controlled by an item tag so you can customize what is used to repair anvils
 
 ![2023-02-10_18 46 37](https://user-images.githubusercontent.com/62686557/218227784-fc0f72cd-5dc7-4611-a7e0-4a44e4a7b752.png)
-
-
-# Dangerous Stonecutters
-* Stonecutters will now deal damage to any entity standing on top of them
-* They have a custom death message to go along with this
-
-![2023-04-08_19 18 52](https://user-images.githubusercontent.com/62686557/230748045-649463fb-d7e7-4379-9c3b-6640190958ec.png)
-![2023-04-08_19 19 08](https://user-images.githubusercontent.com/62686557/230748047-431561ed-1c5f-44a4-ae46-1ff3a1f97050.png)
 
 
 # Nether Portals

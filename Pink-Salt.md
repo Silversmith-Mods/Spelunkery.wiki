@@ -58,5 +58,7 @@
 * Illumination will be transferred to all adjacent rock salt blocks with a distance the same as the strength of the original light source
 * Illuminated salt blocks emit a comparator output equal to the distance from the nearest light source
 
+![2023-12-16_13 52 35](https://github.com/AstralOrdana/Spelunkery/assets/62686557/389fe98c-15c6-40cf-bd05-28daea6ee2ce)
+
 ![2023-12-16_13 50 52](https://github.com/AstralOrdana/Spelunkery/assets/62686557/89ae79f6-aad0-4fa2-9cf6-dfa6ebdf2aeb)
 

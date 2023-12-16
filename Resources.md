@@ -150,14 +150,13 @@
 ![2023-01-15_00 39 58](https://user-images.githubusercontent.com/62686557/212526755-0a4bd141-2f61-411c-8264-73700b38449a.png)
 
 
-# Magnetite
-
-### Magnetite Block
+# Raw Magnetite
 * Magnetite generates in small clusters underground, surrounded by Lava and Deepslate iron, encased in a shell of Obsidian
 * Drops Magnetite Chunks and can only be obtained by using Silk Touch or a Hammer and Chisel
 * Can be crafted into a Lodestone by combining with Chiseled Stone Bricks and Cinnabar
 
-![2023-02-01_17 35 37](https://user-images.githubusercontent.com/62686557/216192006-71df3fd1-8de3-4b0a-a305-edfac9d84620.png)
+![2023-07-23_15 27 21](https://github.com/AstralOrdana/Spelunkery/assets/62686557/ec03f00a-1cca-4d3f-8290-315c13a5bc4a)
+
 
 
 ### Magnetite Chunk

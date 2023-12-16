@@ -55,18 +55,12 @@
 ![2023-07-23_15 32 44](https://github.com/AstralOrdana/Spelunkery/assets/62686557/54aca1a7-519d-46fa-909d-e3beefe3f94f)
 
 
-# Nephrite Charm
-* The Nephrite Charm can store up to 30 levels of experience and transfer them back to you at will
+# Tuning Fork
+* Crafted from Amethyst and Copper
+* When activated by right click, it will attempt to detect and amethyst geode nearby
+* If successful, it will point toward the geode that was located and vibrate faster the closer you get to the geode.
 
-![2023-01-15_01 13 16](https://user-images.githubusercontent.com/62686557/212527991-dde22343-08e8-4422-b43d-df0e114dc025.png)
-
-
-# Bottle o' Dimensional Tears
-* Can be obtained by using an empty bottle on Crying Obsidian or a Charged Respawn Anchor
-* Can be used in place of a Flint and Steel to ignite a nether portal
-* Drinking a bottle will teleport you to your spawnpoint, even across dimensions 
-
-![2023-01-15_01 40 12](https://user-images.githubusercontent.com/62686557/212528799-ffeb926f-b321-459d-8647-94a82c1eb1ff.png)
+![tuning_fork](https://github.com/AstralOrdana/Spelunkery/assets/62686557/2eae2db1-c69a-45ae-b25b-e272d7616a23)
 
 
 # Echo Fork
@@ -84,6 +78,13 @@
 * Instead, it stays in your your inventory, allowing you to immediately track down your death point
 
 ![compass](https://user-images.githubusercontent.com/62686557/212528491-df778e79-1fc7-4b4b-9482-084eba087896.png)
+
+# Bottle o' Dimensional Tears
+* Can be obtained by using an empty bottle on Crying Obsidian or a Charged Respawn Anchor
+* Can be used in place of a Flint and Steel to ignite a nether portal
+* Drinking a bottle will teleport you to your spawnpoint, even across dimensions 
+
+![2023-01-15_01 40 12](https://user-images.githubusercontent.com/62686557/212528799-ffeb926f-b321-459d-8647-94a82c1eb1ff.png)
 
 # Hammer and Chisel
 * Hammer and Chisels can be crafted from Flint or Obsidian, determining their durability and mining level

@@ -14,11 +14,22 @@
 ![rails](https://user-images.githubusercontent.com/62686557/212528587-4fd1e374-9b19-422b-8941-116dbe58fc6e.png)
 
 
-# Parachute
+# Parachutes
 * The parachute is an item crafted from string and wool that, when held in your inventory will automatically deploy and slow your fall if it detects youve fallen far enough that you will take significant damage when you land
 * The parachute needs to be folded back up once you land in order for it to be ready to catch you if you fall again
 
 ![2023-07-23_15 37 21](https://github.com/AstralOrdana/Spelunkery/assets/62686557/8f7475dd-489b-4b12-b2c8-02ea76de27c7)
+
+
+# Channels & Sluices
+* Channels can be crafted from Wood or Stone Bricks and Honeycomb
+* Water, when flowing over the top of a channel, will only be able to flow over the sides that are open
+* To toggle whether a side of a channel is open or closed, right-click that face with an axe or pickaxe depending on if its made of wood or stone
+* Sluices are a special type of Channel that has an internal inventory of 9 slots and, when fluids flow over the top of them and through their Grated sides, they generate items depending on the type of fluid
+* Additionally, certain items can be sent through the sluice while it has a fluid flowing through it and that item will be sluiced to produce certain items
+* For example, sluicing Dirt through water can produce pebbles or seeds.
+
+![channels_and_sluices](https://github.com/AstralOrdana/Spelunkery/assets/62686557/672d950c-fd40-413c-af8c-0316a6aff338)
 
 
 # Glow Sticks

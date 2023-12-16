@@ -15,7 +15,7 @@
 * You can empty and fill cauldrons with Bottles o' Dimensional Tears
 * You will always find one Bottle o' Dimensional Tears in each Ruined Portal loot chest
 
-![2023-02-13_13 09 03](https://user-images.githubusercontent.com/62686557/218551690-35126f65-7dc0-474b-a908-e84ff6c0be7a.png)
+![2023-12-16_15 13 56](https://github.com/AstralOrdana/Spelunkery/assets/62686557/057be9b5-0eb8-45cb-b9bf-651e74d5e427)
 
 
 ## Bucket of Dimensional Tears
@@ -24,14 +24,14 @@
 * Holding shift will prevent you from being teleported
 * Buckets can be used to empty and fill cauldrons
 
-![2023-02-13_13 09 22](https://user-images.githubusercontent.com/62686557/218551709-a6906937-f8f3-4fa2-8429-7e5a380bb224.png)
+![2023-12-16_15 14 26](https://github.com/AstralOrdana/Spelunkery/assets/62686557/c3079d97-25c8-4d21-87eb-901d66e6982c)
 
 
 ## Cauldron of Dimensional Tears
 * Can be emptied and filled using bottles or buckets
 * falling into a full cauldron will teleport you to your spawnpoint and reduce the level of fluid in the cauldron by one
 
-![2023-02-13_13 09 40](https://user-images.githubusercontent.com/62686557/218551725-cbe557ce-8443-4304-9a8c-964428afdab8.png)
+![2023-12-16_15 14 48](https://github.com/AstralOrdana/Spelunkery/assets/62686557/10f52291-8bed-48af-b2c6-ff196d6e8d73)
 
 
 ## Mod Compat

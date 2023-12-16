@@ -18,6 +18,12 @@
 ![2023-01-15_00 29 03](https://user-images.githubusercontent.com/62686557/212526422-06cb3e9f-a6a6-4eeb-a869-fd1bcf741e0b.png)
 
 
+# Crevasse Carvers
+* The Crevasse type carvers from the experimental worldgen snapshots have been re-implemented into spelunkery with their shapes slightly tweaked
+
+![crevasse](https://github.com/AstralOrdana/Spelunkery/assets/62686557/f2f81d44-37e0-4763-b7ec-5e8b24e6381d)
+
+
 # Lodestones
 * Lodestones now have an alternate crafting recipe using a [Magnetite Block](https://github.com/AstralOrdana/Spelunkery/wiki/Resources#magnetite-block) instead of Netherite
 

@@ -26,12 +26,13 @@
 ![2023-02-13_13 57 04](https://user-images.githubusercontent.com/62686557/218561688-0e67f15d-69a4-4697-87e3-f519fe95217b.png)
 
 
-## Lump of Coal
-* Coal can be crafted into eight Lumps of Coal 
-* Lumps of Coal smelt one item each
-* They also drop from Deepslate Coal Ore
+## Lump of Coal & Charcoal Briquette
+* Coal and Charcoal can be crafted into eight Lumps of Coal or Charcoal Briquettes respectively
+* They both smelt one item each
+* Lumps of coal can drop from Deepslate Coal Ore
+* Charcoal Briquettes can be obtained by smelting or blasting certain food items
 
-![2023-02-03_12 03 52](https://user-images.githubusercontent.com/62686557/216675548-3321a10e-2d63-424b-9c28-8e46546bcfb8.png)
+![2023-12-16_14 20 19](https://github.com/AstralOrdana/Spelunkery/assets/62686557/9da97549-c2d1-4ffb-88aa-0c9428916ca8)
 
 
 ## Gem Shards
@@ -126,9 +127,25 @@
 ![2023-01-31_10 14 32](https://user-images.githubusercontent.com/62686557/216679580-6232c448-6d9a-4287-afb8-c9bdbf3e9117.png)
 
 
+# Sulfur
+* Sulfur is a yellow powder that can be made into a block or placed as layers
+* It can be obtained in the nether in patches on the shores of Soul Sand Valleys
+* It can be used to craft gunpowder
+
+![sulfur_patches](https://github.com/AstralOrdana/Spelunkery/assets/62686557/100529e7-9283-4d9b-9ce2-836a35bca9ea)
+
+
+# Saltpeter
+* Saltpeter is a white powder that can be made into a block or placed as layers
+* It can be obtained in a [Sluice] by washing clay through water or passively from [Spring Water]
+* It can be used to craft Bonemeal, Gunpowder or dry Rotten Flesh into Leather
+
+![2023-12-16_14 27 05](https://github.com/AstralOrdana/Spelunkery/assets/62686557/a0890aec-b420-43c2-86f3-91dba7b47f14)
+
+
 # Nephrite
 * A dark green stone found in small boulders deep underground, encased by Tuff and surrounding something more sinister in its core
-* Can be crafted into various useful [tools](https://github.com/AstralOrdana/Spelunkery/wiki/Utilities#nephrite-charm) and [components](https://github.com/AstralOrdana/Spelunkery/wiki/Nephrite-XP-Storage)
+* Can be crafted into various useful [components](https://github.com/AstralOrdana/Spelunkery/wiki/Nephrite-XP-Storage)
 
 ![2023-01-15_00 39 58](https://user-images.githubusercontent.com/62686557/212526755-0a4bd141-2f61-411c-8264-73700b38449a.png)
 

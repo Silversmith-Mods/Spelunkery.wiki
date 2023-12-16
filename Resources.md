@@ -153,7 +153,7 @@
 
 # Saltpeter
 * Saltpeter is a white powder that can be made into a block or placed as layers
-* It can be obtained in a [Sluice] by washing clay through water or passively from [Spring Water]
+* It can be obtained in a [Sluice](https://github.com/AstralOrdana/Spelunkery/wiki/Utilities#channels--sluices) by washing clay through water or passively from [Spring Water](https://github.com/AstralOrdana/Spelunkery/wiki/Resources#spring-water)
 * It can be used to craft Bonemeal, Gunpowder or dry Rotten Flesh into Leather
 
 ![2023-12-16_14 27 05](https://github.com/AstralOrdana/Spelunkery/assets/62686557/a0890aec-b420-43c2-86f3-91dba7b47f14)

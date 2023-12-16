@@ -26,6 +26,21 @@
 ![2023-02-13_13 57 04](https://user-images.githubusercontent.com/62686557/218561688-0e67f15d-69a4-4697-87e3-f519fe95217b.png)
 
 
+## Gem Shards
+* Cinnabar, Lapis Lazuli, Emeralds and Diamonds each can be crafted into nine of their respective Shards, making Shards function like Nuggets
+* Gem Shards also have Rough versions like the gems and gem blocks do which can be polished and crafted into rough gems
+* Much like the metal ores, the Deepslate variants of the gem ores will occasionally drop extra Rough Shards when mined
+
+![2023-01-15_00 15 46](https://user-images.githubusercontent.com/62686557/212525942-5eac6fcd-33f2-4d3a-83ce-2c4483287971.png)
+
+
+### Sully's Mod Compat
+* When playing with Sully's Mod installed, Rough and Polished Jade Shards are enabled.
+
+![2023-02-03_12 06 01](https://user-images.githubusercontent.com/62686557/216675531-186eb9bc-f983-47f2-8eea-3464a50ab041.png)
+![2023-02-13_13 49 19](https://user-images.githubusercontent.com/62686557/218560781-2af51676-6809-4565-990c-5f769b0711ef.png)
+
+
 ## Lump of Coal & Charcoal Briquette
 * Coal and Charcoal can be crafted into eight Lumps of Coal or Charcoal Briquettes respectively
 * They both smelt one item each
@@ -35,27 +50,12 @@
 ![2023-12-16_14 20 19](https://github.com/AstralOrdana/Spelunkery/assets/62686557/9da97549-c2d1-4ffb-88aa-0c9428916ca8)
 
 
-## Gem Shards
-* Cinnabar, Lapis Lazuli, Emeralds and Diamonds each can be crafted into nine of their respective Shards, making Shards function like Nuggets
-* Gem Shards also have Rough versions like the gems and gem blocks do which can be polished and crafted into rough gems
-* Much like the metal ores, the Deepslate variants of the gem ores will occasionally drop extra Rough Shards when mined
-
-![2023-01-15_00 15 46](https://user-images.githubusercontent.com/62686557/212525942-5eac6fcd-33f2-4d3a-83ce-2c4483287971.png)
-
-
 ## Pebbles
 * Pebbles come in six types; Cobblestone, Deepslate, Netherrack, Basalt, Blackstone, and End Stone
 * 9 Pebbles can be crafted from their respective stone type and 9 of them can be made back into that stone
 * They can be thrown like snowballs and if they hit an entity, they will knock it back but deal no damage
 
 ![2023-12-16_15 25 32](https://github.com/AstralOrdana/Spelunkery/assets/62686557/56599c0f-3326-465c-9171-87690ba1b1a1)
-
-
-### Sully's Mod Compat
-* When playing with Sully's Mod installed, Rough and Polished Jade Shards are enabled.
-
-![2023-02-03_12 06 01](https://user-images.githubusercontent.com/62686557/216675531-186eb9bc-f983-47f2-8eea-3464a50ab041.png)
-![2023-02-13_13 49 19](https://user-images.githubusercontent.com/62686557/218560781-2af51676-6809-4565-990c-5f769b0711ef.png)
 
 
 # Rough Gemstones

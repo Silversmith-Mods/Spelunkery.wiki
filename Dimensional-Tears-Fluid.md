@@ -3,7 +3,8 @@
 * For players, that is their respawn point
 * For players with an unset point and all other entities, that is worldspawn
 
-![2023-02-13_13 07 30](https://user-images.githubusercontent.com/62686557/218551671-2c29385d-4c54-4adc-903a-e1d58c51f614.png)
+
+![2023-09-01_13 32 17](https://github.com/AstralOrdana/Spelunkery/assets/62686557/dce6b1b1-8c63-454d-9f57-05d6748d4a45)
 
 
 ## Bottle o' Dimensional Tears

@@ -14,6 +14,13 @@
 ![rails](https://user-images.githubusercontent.com/62686557/212528587-4fd1e374-9b19-422b-8941-116dbe58fc6e.png)
 
 
+# Parachute
+* The parachute is an item crafted from string and wool that, when held in your inventory will automatically deploy and slow your fall if it detects youve fallen far enough that you will take significant damage when you land
+* The parachute needs to be folded back up once you land in order for it to be ready to catch you if you fall again
+
+![2023-07-23_15 37 21](https://github.com/AstralOrdana/Spelunkery/assets/62686557/8f7475dd-489b-4b12-b2c8-02ea76de27c7)
+
+
 # Glow Sticks
 * Glow Sticks are a light source that can be placed on any surface or thrown like a snowball (placing itself wherever it lands)
 * They can be thrown and placed underwater, making them ideal for subnautical exploration
@@ -36,7 +43,7 @@
 * If there is a Magnetite block within 128 blocks, the compass will point toward it instead of north
 * Crafted by combining a Compass and a Magnetite Chunk in a Smithing Table
 
-![2023-02-01_17 40 11](https://user-images.githubusercontent.com/62686557/216193068-04327755-9f45-4730-a9bf-33961cb89cbb.png)
+![2023-07-23_15 31 42](https://github.com/AstralOrdana/Spelunkery/assets/62686557/8d9674a3-c7ca-4a6e-8e4f-906087ad088d)
 
 
 # Item Magnet
@@ -44,7 +51,8 @@
 * When activated by right click, draws nearby items toward the player
 * Activated Item Magnets in Item Frames will also draw in items, useful for automatic farms
 
-![2023-02-01_17 39 13](https://user-images.githubusercontent.com/62686557/216192499-04c0bdef-99fe-4644-a137-e49d88de4060.png)
+![2023-07-23_15 32 36](https://github.com/AstralOrdana/Spelunkery/assets/62686557/82c38b97-38b3-47bf-9263-ecd10de0619c)
+![2023-07-23_15 32 44](https://github.com/AstralOrdana/Spelunkery/assets/62686557/54aca1a7-519d-46fa-909d-e3beefe3f94f)
 
 
 # Nephrite Charm

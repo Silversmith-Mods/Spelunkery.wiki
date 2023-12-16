@@ -151,15 +151,8 @@
 
 
 # Raw Magnetite
-* Magnetite generates in small clusters underground, surrounded by Lava and Deepslate iron, encased in a shell of Obsidian
-* Drops Magnetite Chunks and can only be obtained by using Silk Touch or a Hammer and Chisel
-* Can be crafted into a Lodestone by combining with Chiseled Stone Bricks and Cinnabar
+* Raw magnetite blocks can be found mixed into Large Iron Veins
+* They drop Raw Magnetite when mined which can be used to craft various [utilities](https://github.com/AstralOrdana/Spelunkery/wiki/Utilities#magnetic-compass)
 
 ![2023-07-23_15 27 21](https://github.com/AstralOrdana/Spelunkery/assets/62686557/ec03f00a-1cca-4d3f-8290-315c13a5bc4a)
-
-
-
-### Magnetite Chunk
-* Drops from Magnetite Blocks, used to craft various [utilities](https://github.com/AstralOrdana/Spelunkery/wiki/Utilities#magnetic-compass)
-
-![2023-02-01_17 38 23](https://user-images.githubusercontent.com/62686557/216192483-e2b7200a-e2f7-40d1-887c-0e254a918a13.png)
+![2023-07-23_15 30 46](https://github.com/AstralOrdana/Spelunkery/assets/62686557/22695a63-c475-4b39-805e-5d9c226b117b)

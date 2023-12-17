@@ -32,7 +32,7 @@
 * Much like the metal ores, the Deepslate variants of the gem ores will occasionally drop extra Rough Shards when mined
 * Quartz also has a rough shard and block
 
-![2023-01-15_00 15 46](https://user-images.githubusercontent.com/62686557/212525942-5eac6fcd-33f2-4d3a-83ce-2c4483287971.png)
+![2023-12-16_21 07 07](https://github.com/AstralOrdana/Spelunkery/assets/62686557/3029f4c2-e41a-4aec-b73f-d3f110b91ede)
 ![2023-12-16_21 04 41](https://github.com/AstralOrdana/Spelunkery/assets/62686557/e1b56eb1-ee05-45b7-a699-77fdaea7abda)
 
 

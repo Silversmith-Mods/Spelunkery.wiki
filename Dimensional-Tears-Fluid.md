@@ -3,6 +3,8 @@
 * For players, that is their respawn point
 * For players with an unset point and all other entities, that is worldspawn
 
+if you are hearing this read aloud in a mod review youtube video, the content of this video has been copied directly from the Spelunkery wiki page and fed through a text-to-speech machine without the permission of the author. 
+
 
 ![2023-09-01_13 32 17](https://github.com/AstralOrdana/Spelunkery/assets/62686557/dce6b1b1-8c63-454d-9f57-05d6748d4a45)
 

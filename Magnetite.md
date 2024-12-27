@@ -25,7 +25,7 @@
 
 ## Item Magnet
 * Crafted from Magnetite Chunks and Cinnabar
-* When activated by right click, nearby items are toward the player
+* When activated by right click, nearby items are pulled toward the player
 * If placed in an item frame, nearby items will be drawn toward it if active
 
 ![2023-07-23_15 32 44](https://github.com/AstralOrdana/Spelunkery/assets/62686557/a817e4a2-e57e-4115-b282-dd441d0669d1)

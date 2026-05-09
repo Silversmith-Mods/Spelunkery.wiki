@@ -83,8 +83,7 @@
 * Once a Diamond Grindstone reaches Depleted 3, it can no longer polish rough diamonds or emeralds
 * Shift right-clicking a depleted Diamond Grindstone with a Rough Diamond Shard will restore it by one Depletion stage at a time
 
-<img width="1920" height="1080" alt="Spelunkery Diamond Grindstone" src="https://github.com/user-attachments/assets/8be74365-ec42-4697-9262-a8125c437d05" />
-
+![Diamond Grindstone](https://github.com/user-attachments/assets/8be74365-ec42-4697-9262-a8125c437d05)
 
 # M'ores
 * In addition to the Stone and Deepslate ores found in vanilla, Spelunkery provides variants of each ore for Granite, Andesite, Diorite and Tuff

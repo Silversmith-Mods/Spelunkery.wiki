@@ -83,7 +83,7 @@
 * Once a Diamond Grindstone reaches Depleted 3, it can no longer polish rough diamonds or emeralds
 * Shift right-clicking a depleted Diamond Grindstone with a Rough Diamond Shard will restore it by one Depletion stage at a time
 
-![2023-01-14_23 50 00](https://user-images.githubusercontent.com/62686557/212525540-1b83a4bc-e3d7-46b2-baa5-8e4860b0124b.png)
+<img width="1920" height="1080" alt="Spelunkery Diamond Grindstone" src="https://github.com/user-attachments/assets/8be74365-ec42-4697-9262-a8125c437d05" />
 
 
 # M'ores
